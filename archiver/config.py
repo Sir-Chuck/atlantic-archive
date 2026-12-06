@@ -40,6 +40,11 @@ MIN_POLL_INTERVAL = 55 * 60   # refuse to poll again sooner than this (seconds)
 MAX_CHILD_SITEMAPS = 3
 SITEMAP_LOOKBACK_DAYS = 8
 
+# Ignore entries published more than this many days before a run. Some section
+# feeds are dormant and still list posts from years ago; without this the first
+# run would scatter a backlog of old articles across ancient week pages.
+MAX_AGE_DAYS = 14
+
 # Weeks are assigned in The Atlantic's home time zone.
 TZ = ZoneInfo("America/New_York")
 

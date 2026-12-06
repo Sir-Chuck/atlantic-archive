@@ -5,6 +5,7 @@ from __future__ import annotations
 import os
 import traceback
 from dataclasses import dataclass, field
+from datetime import timedelta
 
 from . import config
 from .feeds import fetch_feed, load_feed_list, verify_feeds
@@ -22,6 +23,7 @@ class SourceResult:
     seen: int = 0          # entries read from this source
     new: int = 0           # articles first discovered via this source
     updated: int = 0       # existing articles this source added data to
+    old: int = 0           # skipped: published more than MAX_AGE_DAYS ago
     error: str = ""
 
 
@@ -55,17 +57,17 @@ class RunReport:
         )
 
     def table(self) -> str:
-        rows = [f"{'source':<26} {'status':<13} {'seen':>5} {'new':>5} {'merged':>6}"]
+        rows = [f"{'source':<26} {'status':<13} {'seen':>5} {'new':>5} {'merged':>6} {'old':>5}"]
         for s in self.sources:
-            rows.append(f"{s.name:<26} {s.status:<13} {s.seen:>5} {s.new:>5} {s.updated:>6}"
+            rows.append(f"{s.name:<26} {s.status:<13} {s.seen:>5} {s.new:>5} {s.updated:>6} {s.old:>5}"
                         + (f"  {s.error}" if s.error else ""))
         return "\n".join(rows)
 
     def markdown(self) -> str:
         lines = ["### Atlantic poll", "", self.summary_line(), "",
-                 "| source | status | seen | new | merged | error |", "|---|---|--:|--:|--:|---|"]
+                 "| source | status | seen | new | merged | too old | error |", "|---|---|--:|--:|--:|--:|---|"]
         for s in self.sources:
-            lines.append(f"| {s.name} | {s.status} | {s.seen} | {s.new} | {s.updated} | {s.error} |")
+            lines.append(f"| {s.name} | {s.status} | {s.seen} | {s.new} | {s.updated} | {s.old} | {s.error} |")
         return "\n".join(lines) + "\n"
 
 
@@ -74,7 +76,12 @@ def _ingest(store: Store, result: SourceResult, articles, seen_at: str):
         result.status = "not-modified"
         return
     result.seen = len(articles)
+    cutoff = parse_iso(seen_at) - timedelta(days=config.MAX_AGE_DAYS)
     for a in articles:
+        published = parse_iso(a.get("published"))
+        if published and published < cutoff and a["url"] not in store.articles:
+            result.old += 1
+            continue
         outcome = store.add(a, seen_at)
         if outcome == "new":
             result.new += 1

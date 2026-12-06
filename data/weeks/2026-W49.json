@@ -1,0 +1,1322 @@
+{
+ "week": "2026-W49",
+ "articles": [
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/2026-space-telescope-advent-calendar/689604/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-06T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/michael-collier-bookstore/689419/",
+   "title": "The Bookstore",
+   "author": "Michael Collier",
+   "sections": [
+    "magazine"
+   ],
+   "published": "2026-12-06T17:00:00Z",
+   "summary": "A poem",
+   "sources": [
+    "feed:all"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-6-2026-space-telescope-advent-calendar-superbubble-heart-nebula/689629/",
+   "title": "A ‘Superbubble’ at the Heart of a Nebula",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-06T15:14:09Z",
+   "summary": "Day 6 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/mike-waltz-job-press-secretary/689690/",
+   "title": "A Press Secretary Who Obviously Loves Giving Information to Journalists",
+   "author": "Alexandra Petri",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-06T15:03:00Z",
+   "summary": "Mike Waltz was made for this job.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625/",
+   "title": "What Is Fiction For?",
+   "author": "David Brooks",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-06T14:00:00Z",
+   "summary": "The novelist George Saunders became famous as a guru of kindness, but at his desk he’s just trying to write one true sentence.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/russia-ukraine-nato-jet-powered-drones/689682/",
+   "title": "The Unlikely Answer to Russia’s Jet-Powered Drones",
+   "author": "Ken Harbaugh",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-06T13:30:00Z",
+   "summary": "Young Ukrainian fighter pilots have made NATO’s cast-off F-16 warplanes into the single best instrument for protecting their country’s skies.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/eye-of-marie-caroline-duchess-of-aumale/689405/",
+   "title": "Look Closer: A Visual Love Letter",
+   "author": "Susan Tallman",
+   "sections": [
+    "culture",
+    "magazine"
+   ],
+   "published": "2026-12-06T13:00:00Z",
+   "summary": "What a tiny portrait of the eye of the duchess of Aumale can teach us about desire",
+   "sources": [
+    "feed:all",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/",
+   "title": "Why Massachusetts Spent $1 Billion to Build a Nearly Empty Train",
+   "author": "Marc J. Dunkelman",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-06T13:00:00Z",
+   "summary": "Progressives have yet to accept that to do big things, an activist government needs to be empowered to decide to make some citizens unhappy.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/james-talarico-democrats-young-men/689668/",
+   "title": "James Talarico and the Politics of Restraint",
+   "author": "Elaine Godfrey",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-06T12:00:00Z",
+   "summary": "Democrats reaped the rewards of being relentlessly, and often cringe-inducingly, themselves.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/joy-sharing-old-favorites-with-loved-ones-culture-entertainment-recs/689683/",
+   "title": "The Joy of Sharing Old Favorites With Loved Ones",
+   "author": "Matt Viser",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-06T12:00:00Z",
+   "summary": "Culture and entertainment recommendations including Dead Poets Society, Freaks and Geeks, and more",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/health/2026/12/great-estrogen-squeeze/689689/",
+   "title": "The Great Estrogen Squeeze",
+   "author": "Vivian Salama",
+   "sections": [
+    "health"
+   ],
+   "published": "2026-12-05T15:44:04Z",
+   "summary": "More women want menopause treatment, and drugmakers can’t keep up.",
+   "sources": [
+    "feed:all",
+    "feed:health",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-5-2026-space-telescope-advent-calendar-active-spiral-galaxy/689628/",
+   "title": "An Active Spiral Galaxy",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-05T15:28:31Z",
+   "summary": "Day 5 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national/2026/12/huang-hearing-washington-week/689688/",
+   "title": "What Jensen Huang’s Hearing May Have Revealed",
+   "author": "The Editors",
+   "sections": [
+    "national"
+   ],
+   "published": "2026-12-05T15:09:09Z",
+   "summary": "Panelists on Washington Week With The Atlantic joined to discuss the Senate hearing in which lawmakers from both parties questioned the recently reinstated Nvidia CEO.",
+   "sources": [
+    "feed:all",
+    "feed:national",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/wizard-behind-modern-fantasy-fiction/689653/",
+   "title": "How Ursula K. Le Guin Remade Magic",
+   "author": "Lev Grossman",
+   "sections": [
+    "books"
+   ],
+   "published": "2026-12-05T14:00:00Z",
+   "summary": "The writer reshaped the rules of a literary genre in ways that continue to define it today.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/book-recommendations-worth-making-time-for/689680/",
+   "title": "These Books Are Worth Making Time For",
+   "author": "Rafaela Jinich",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-05T13:00:00Z",
+   "summary": "Some recommended reads for the holiday season ahead",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/paul-thomas-anderson-cameron-winter-carnegie-hall/689408/",
+   "title": "Paul Thomas Anderson Announces the Arrival of a New Rock Star",
+   "author": "James Parker",
+   "sections": [
+    "culture",
+    "magazine"
+   ],
+   "published": "2026-12-05T13:00:00Z",
+   "summary": "His new concert film, on Cameron Winter’s residency at Carnegie Hall, spotlights a new virtuoso.",
+   "sources": [
+    "feed:all",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/12/no-gifts-please-backlash/689671/",
+   "title": "The Selfishness of ‘No Gifts, Please’",
+   "author": "Franklin Schneider",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-12-05T13:00:00Z",
+   "summary": "What I learned when I decided to opt out of exchanges",
+   "sources": [
+    "feed:all",
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/wild-horse-nine-cia-film/689676/",
+   "title": "The CIA of the Imagination and of Wild Horse Nine",
+   "author": "Robert F. Worth",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-05T12:00:00Z",
+   "summary": "A new film captures the gap between the Olympian reputation and often-shambolic reality of American espionage.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/ro-khanna-campaigning-democratic-voters/689687/",
+   "title": "Ro Khanna’s Clumsy Campaigning",
+   "author": "David A. Graham",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-04T22:21:00Z",
+   "summary": "The representative is aware that Democratic voters want to see more combative leadership, but his attempts to deliver it keep landing awkwardly.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/jensen-huang-security-clearance-nvidia/689684/",
+   "title": "Maybe Jensen Huang Needs a New Lawyer",
+   "author": "Shane Harris",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-04T22:18:46Z",
+   "summary": "The Nvidia CEO told Congress that he didn’t report his affair. That’s potentially a crime.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/kennedy-center-renovation/689685/",
+   "title": "A Win for the Kennedy Center, but Not for Trump",
+   "author": "Janay Kingsberry",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-04T21:38:00Z",
+   "summary": "The distressed arts complex can finally proceed with a renovation. Only the president is standing in the way.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/the-humiliation-of-jensen-huang/689670/",
+   "title": "The Humiliation of Jensen Huang",
+   "author": "Charlie Warzel",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-04T21:06:00Z",
+   "summary": "And what it means for the balance of power between Silicon Valley and Washington",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/",
+   "title": "Democrats and Republicans Can Agree on One Thing",
+   "author": "Helen Lewis",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-04T19:41:52Z",
+   "summary": "Jensen Huang is taking them for fools.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/books-briefing-reading-dating-singles/689679/",
+   "title": "Call Me, Ishmael",
+   "author": "Emma Sarappo",
+   "sections": [
+    "books",
+    "newsletters"
+   ],
+   "published": "2026-12-04T19:15:00Z",
+   "summary": "Does reading make you hotter?",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-jensen-huang-congress/689675/",
+   "title": "Congress Is Suddenly Remembering How to Do Its Job",
+   "author": "Quinta Jurecic",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-04T17:45:48Z",
+   "summary": "The Jensen Huang hearing was a preview of what real oversight could look like in the year ahead.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/photos-of-the-week-meat-bags-tom-turkey-gingerbread-village/689659/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-04T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-4-2026-space-telescope-advent-calendar-nebula-close/689627/",
+   "title": "A Nebula Close-Up",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-04T15:43:31Z",
+   "summary": "Day 4 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669/",
+   "title": "Aaron Rodgers Violated the Code",
+   "author": "Peter Wehner",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-04T15:14:49Z",
+   "summary": "The quarterback misread everyone, especially the fraternity of former players.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663/",
+   "title": "Brasília, Where City Planning Went Too Far",
+   "author": "Paul Goldberger",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-04T14:35:13Z",
+   "summary": "The joy and excitement of urban life requires an element of surprise.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660/",
+   "title": "AI Has Resurrected the Wrong Writers",
+   "author": "Gal Beckerman",
+   "sections": [
+    "books"
+   ],
+   "published": "2026-12-04T14:00:00Z",
+   "summary": "Russians have turned Gogol and Tolstoy into AI, which means it’s time for a word stronger than irony.",
+   "sources": [
+    "feed:books",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/patrick-braxton-newbern-alabama-mayor/689403/",
+   "title": "The Smallest Coup in the World",
+   "author": "Rowan Moore Gerety",
+   "sections": [
+    "ideas",
+    "magazine",
+    "politics"
+   ],
+   "published": "2026-12-04T13:30:00Z",
+   "summary": "The mayor of Newbern, Alabama, won reelection in a landslide. So why did some townspeople keep resisting him?",
+   "sources": [
+    "feed:ideas",
+    "feed:politics"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/12/americans-eating-alone/689666/",
+   "title": "A Major Change in American Mealtime",
+   "author": "Julie Beck",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-12-04T13:00:00Z",
+   "summary": "The unstoppable rise of eating alone",
+   "sources": [
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/trumpcare-universal-healthcare/689661/",
+   "title": "Stop Trying to Make TrumpCare Happen",
+   "author": "Jonathan Chait",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-04T12:30:00Z",
+   "summary": "It’s not going to happen.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/the-departed-20th-anniversary-boston/689652/",
+   "title": "Living in Boston Used to Feel Like a Movie",
+   "author": "Sophie Haigney",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-04T12:00:00Z",
+   "summary": "The Departed captures something especially cinematic about the city where it takes place.",
+   "sources": [
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/robert-garcia-democrat-oversight-trump/689646/",
+   "title": "Trump’s New Foil",
+   "author": "Isaac Stanley-Becker",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-04T11:00:00Z",
+   "summary": "Robert Garcia favors a maximalist approach to holding the president accountable.",
+   "sources": [
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/",
+   "title": "I Was in Counterintelligence. The Nvidia Scandal Is a Nightmare.",
+   "author": "Michael Feinberg",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-04T11:00:00Z",
+   "summary": "We won’t know for years how much harm Jensen Huang caused.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/what-the-aids-crisis-left-behind/689665/",
+   "title": "What the AIDS Crisis Left Behind",
+   "author": "Álex Maroño Porto",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-04T00:48:00Z",
+   "summary": "Even as attitudes toward the disease have shifted, many people still struggle with fears and stigma.",
+   "sources": [
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/jensen-huang-nvidia-republicans-hearing/689658/",
+   "title": "The Day Republicans Fell Out of Line",
+   "author": "Russell Berman, Jonathan Lemire",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-03T23:32:08Z",
+   "summary": "The GOP pummeled Jensen Huang—and tested how much space it could create from a lame-duck president.",
+   "sources": [
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-testimony-lessons-learmed/689664/",
+   "title": "It’s Okay! Jensen Huang Says He Learned a Lot.",
+   "author": "Alexandra Petri",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-03T22:37:00Z",
+   "summary": "Great news: He’ll be a better CEO now.",
+   "sources": [
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/",
+   "title": "Kushner and Witkoff Don’t Understand the Ukraine War—But Putin Does",
+   "author": "Tom Nichols",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-03T21:54:03Z",
+   "summary": "The president’s representatives think Ukrainians should just surrender their existence.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/jensen-huang-senate-hearing-nvidia/689656/",
+   "title": "The Myth of Jensen Huang Is Unraveling",
+   "author": "Matteo Wong, Alexandra Tremayne-Pengelly",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-03T20:57:00Z",
+   "summary": "An embarrassing day for the Nvidia CEO",
+   "sources": [
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/american-jews-chinese-food-christmas/689645/",
+   "title": "America’s Other Christmas Tradition",
+   "author": "Marie-Rose Sheinerman",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-03T18:39:59Z",
+   "summary": "More than half of Jews who don’t celebrate Christmas spend the holiday eating Chinese food.",
+   "sources": [
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/investing-warren-buffett-berkshire-hathaway/689647/",
+   "title": "You, Too, Can Invest Like Warren Buffett",
+   "author": "James Surowiecki",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-03T17:47:00Z",
+   "summary": "Dismissing his success as luck overlooks the profundity of his choices.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/mike-leigh-tender-loving-care-video-village/689651/",
+   "title": "The True Movie Event of the Season",
+   "author": "David Sims",
+   "sections": [
+    "culture",
+    "newsletters"
+   ],
+   "published": "2026-12-03T17:27:22Z",
+   "summary": "Mike Leigh’s theatrical approach yields unexpected examinations of our most intimate connections.",
+   "sources": [
+    "feed:culture",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-3-2026-space-telescope-advent-calendar-bright-view-saturn/689626/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-03T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/warren-buffet-othmer-reflection/689649/",
+   "title": "So Long to the Last Quiet Billionaire",
+   "author": "David Frum",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-03T15:41:00Z",
+   "summary": "Warren Buffett was a remnant of a world where people could get rich by investing, saving, and sacrificing.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/aaron-rodgers-mike-mccarthy/689648/",
+   "title": "Imagine If Aaron Rodgers Were Your Co-Worker",
+   "author": "Sally Jenkins",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-03T15:00:00Z",
+   "summary": "In publicly criticizing the Pittsburgh Steelers’ head coach, the once-great quarterback exposed himself as an office backstabber.",
+   "sources": [
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/best-books-2026-emma-cline-marlon-james/689457/",
+   "title": "The Atlantic 10",
+   "author": "The Atlantic Culture Desk",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-03T12:00:00Z",
+   "summary": "The books from 2026 that made us think the most",
+   "sources": [
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/israel-government-netanyahu-eisenkot/689636/",
+   "title": "The End of the Netanyahu Era?",
+   "author": "Hanna Rosin",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-03T11:00:00Z",
+   "summary": "A new government could be taking shape in Israel without its longtime leader.",
+   "sources": [
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
+   "title": "Humanity Has Reached Its Upper Bound in Math",
+   "author": "Idrees Kahloon",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-03T11:00:00Z",
+   "summary": "The subject is for machines now.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/el-sayed-trump-democrats-test/689638/",
+   "title": "Abdul El-Sayed’s Trump Approach Is a Rorschach Test",
+   "author": "David A. Graham",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-02T23:31:00Z",
+   "summary": "But it’s not one that falls along clean ideological lines.",
+   "sources": [
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/china-us-ai-divorce/689623/",
+   "title": "The Global Reverberations of Jensen Huang’s Mistakes",
+   "author": "Liza Lin",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-02T19:08:50Z",
+   "summary": "Silicon Valley’s relationship with China has been unraveling for years. Now it’s finally severed.",
+   "sources": [
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-dan-alexander-trump-wealth/689621/",
+   "title": "How Trump Got So Rich, So Fast",
+   "author": "David Frum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-02T18:00:00Z",
+   "summary": "Dan Alexander on how the president, his family, and his friends are profiting during Trump’s presidency",
+   "sources": [
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/photos-southern-california-flooding/689620/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-02T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-2-2026-space-telescope-advent-calendar-dense-stellar-nursery/689614/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-02T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2026/12/self-help-genre-duckworth-situated-grant-vibe/689023/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "magazine"
+   ],
+   "published": "2026-12-02T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/usa-maga-europe-weapon-sales/689622/",
+   "title": "How Trump Made Buying American Weapons a Bad Deal",
+   "author": "Michael Weiss",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-02T16:38:24Z",
+   "summary": "The independent Europe that MAGA wanted may no longer be a customer for American arms.",
+   "sources": [
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/12/california-flooding/689618/",
+   "title": "California Is in a Perpetual State of Disaster",
+   "author": "Nancy Walecki",
+   "sections": [
+    "science"
+   ],
+   "published": "2026-12-02T14:55:56Z",
+   "summary": "Fires. Mudslides. Floods. Earthquakes. The state can’t catch a break.",
+   "sources": [
+    "feed:science",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/behind-the-scenes-ai-proof/689602/",
+   "title": "Why Behind-the-Scenes Footage Is Taking Over Your Social Feeds",
+   "author": "Alexandra Tremayne-Pengelly",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-02T14:00:00Z",
+   "summary": "B-roll is becoming big business.",
+   "sources": [
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/aqua-splash-2026-color/689616/",
+   "title": "Drowning in Pantone’s Color of the Year",
+   "author": "Ian Bogost",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-02T13:00:00Z",
+   "summary": "“Aqua Splash” has the potential to end this infernal tradition at long last.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/self-portrait-objects-of-desire-celia-paul-memoirs-solitude/689611/",
+   "title": "Who Are You When You’re Alone?",
+   "author": "Lily Meyer",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-02T13:00:00Z",
+   "summary": "The painter Celia Paul is a mother and has had romantic partners. Yet she has prioritized solitude for decades.",
+   "sources": [
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/alex-oconnor-youtube/689613/",
+   "title": "The Lapsed New Atheist",
+   "author": "Luis Parrales",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-02T12:30:00Z",
+   "summary": "Alex O’Connor, a British YouTuber and podcaster, used to be a brash skeptic. Now he’s asking sincere-sounding questions—and gaining a lot more followers.",
+   "sources": [
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/",
+   "title": "The Weird Thing About San Francisco’s Hottest Start-Ups",
+   "author": "Lila Shroff",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-02T12:00:00Z",
+   "summary": "The AI industry is investing big in fiction.",
+   "sources": [
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/trumps-name-change-obsession-super-intelligence/689617/",
+   "title": "Trump’s Obsession With Renaming AI",
+   "author": "Will Gottsegen",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-01T23:12:00Z",
+   "summary": "His commitment to calling it super intelligence won’t change the trajectory of the technology.",
+   "sources": [
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/israel-government-eisenkot-netanyahu/689615/",
+   "title": "The Problem Netanyahu’s Departure Won’t Solve",
+   "author": "Graeme Wood",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-01T20:42:00Z",
+   "summary": "Israel’s new government will have to break some of its promises.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/emo-nazi-fuentes-incel/689610/",
+   "title": "Stop Whining, Emo Nazi",
+   "author": "Ali Breland",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-01T19:16:03Z",
+   "summary": "The white supremacists who feel unloved",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/kushner-ukraine/689599/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-01T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-01T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/how-congress-can-check-the-courts/689560/",
+   "title": "How Congress Can Check the Courts",
+   "author": "Anne Applebaum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-01T16:00:00Z",
+   "summary": "The Supreme Court is not the final say.",
+   "sources": [
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/baaja-permitting-reform-bureaucracy/689609/",
+   "title": "Congress Is Trying to Turn America Into Texas",
+   "author": "Rogé Karma",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-01T14:30:00Z",
+   "summary": "And that’s a good thing for environmentalists.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/meditation-mindfulness-wellness-problem/689525/",
+   "title": "What ‘Mindfulness’ Misses",
+   "author": "Jennie Rothenberg Gritz",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-01T14:00:00Z",
+   "summary": "Go ahead, let your mind wander.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/peace-corps-tech-ai/689605/",
+   "title": "The Trump Administration Has a New Mission for the Peace Corps",
+   "author": "Jack Rodriquez-Vars",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-01T13:00:00Z",
+   "summary": "It wants volunteers to become global ambassadors for American tech.",
+   "sources": [
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/pitchfork-music-criticism/689410/",
+   "title": "Pitchfork Still Matters",
+   "author": "Spencer Kornhaber",
+   "sections": [
+    "books",
+    "culture",
+    "magazine"
+   ],
+   "published": "2026-12-01T13:00:00Z",
+   "summary": "Why music lovers can’t resist its purple praise and red-hot pans",
+   "sources": [
+    "feed:books",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/blob-foreign-policy-establishment/689607/",
+   "title": "The Return of the Living Blob",
+   "author": "Daniel W. Drezner",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-01T12:00:00Z",
+   "summary": "Once upon a time, a hawkish foreign-policy consensus supposedly swallowed Washington. Can such a thing ever really die?",
+   "sources": [
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590/",
+   "title": "How the Law Broke America",
+   "author": "Nicholas Bagley",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-01T12:00:00Z",
+   "summary": "Across the entire government, legal processes have made getting anything done extremely difficult.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/11/jensen-huang-return-trump-impunity/689608/",
+   "title": "A Symbol of Trumpian Impunity",
+   "author": "David A. Graham",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-11-30T22:25:00Z",
+   "summary": "The president has ramped up his no-consequences ethos in recent weeks. Is this the decadence of an era that will soon come to an end?",
+   "sources": [
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-11-30T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/ra-john-legend/689529/",
+   "title": "John Legend Helps Revive a Classic Story",
+   "author": "Adam Harris",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-11-30T16:33:16Z",
+   "summary": "“I wanted the songs to feel like they would be hits in their era.”",
+   "sources": [
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/11/book-dating-events-apps/689576/",
+   "title": "The Hottest Thing a Single Person Can Do",
+   "author": "Faith Hill",
+   "sections": [
+    "books",
+    "family"
+   ],
+   "published": "2026-11-30T15:00:00Z",
+   "summary": "Read.",
+   "sources": [
+    "feed:books",
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/health/2026/11/salmon-worm-parasite-allergic-reaction/689585/",
+   "title": "The Fish Parasite That Tried to Kill Me",
+   "author": "Alex Lee",
+   "sections": [
+    "health"
+   ],
+   "published": "2026-11-30T14:42:25Z",
+   "summary": "A complex of environmental changes has helped a particular roundworm thrive.",
+   "sources": [
+    "feed:health",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/history-museums-smithsonian-nmaahc/689591/",
+   "title": "I Took My 9-Year-Old to See Emmett Till’s Casket",
+   "author": "Clint Smith",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-30T14:00:00Z",
+   "summary": "The whitewashing of history affirms the value of museums—especially for children.",
+   "sources": [
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/",
+   "title": "What the Race Realists Get Wrong",
+   "author": "Thomas Chatterton Williams",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-11-30T13:00:00Z",
+   "summary": "A rising group of intellectuals and firebrands are using the latest advances in genetics to argue that social inequality is encoded in our DNA.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/",
+   "title": "The Drill-Rap Murders",
+   "author": "Jamie Thompson",
+   "sections": [
+    "culture",
+    "ideas",
+    "magazine"
+   ],
+   "published": "2026-11-30T12:00:00Z",
+   "summary": "A violent genre of hip-hop, fueled by social media, is driving an epidemic of killing.",
+   "sources": [
+    "feed:culture",
+    "feed:ideas"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/",
+   "title": "The Best Way to Stop Corruption",
+   "author": "Rebecca Kelly Slaughter",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-11-30T12:00:00Z",
+   "summary": "Get the money back.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/11/living-alone-romanticizing/689582/",
+   "title": "The False Romance of Living Alone",
+   "author": "Samantha Paige Rosen",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-11-30T12:00:00Z",
+   "summary": "Life without roommates isn’t as glamorous as some make it seem.",
+   "sources": [
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/11/jd-vance-2028-president/689506/",
+   "title": "Beltway Elegy",
+   "author": "Vivian Salama, Matt Viser",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-11-30T11:00:00Z",
+   "summary": "J. D. Vance navigates his next political identity.",
+   "sources": [
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  }
+ ]
+}

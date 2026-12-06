@@ -153,3 +153,26 @@ def test_verify_feeds_never_writes_empty_list(tmp_path):
     with pytest.raises(FeedError):
         verify_feeds(FakeFetcher({}), tmp_path / "feeds.json", log=lambda *_: None)
     assert not (tmp_path / "feeds.json").exists()
+
+
+def test_current_url_form_and_sitemap_children():
+    from archiver.sitemaps import pick_children
+    from archiver.textutil import is_article_url, section_from_url
+    u = f"{B}/politics/2026/12/some-slug/689668/"
+    assert is_article_url(u) and section_from_url(u) == "politics"
+    assert not is_article_url(f"{B}/sponsored/brand-2018/x/1853/")
+    kids = [{"loc": f"{B}/sitemaps/{n}.xml", "lastmod": lm} for n, lm in [
+        ("web-2020-02", "2026-12-05"), ("web-2026-12", "2026-12-06"), ("web-2026-11", "2026-12-01"),
+        ("magazine-2026", "2026-12-06"), ("categories", None), ("web-2026-10", "2026-12-06")]]
+    today = datetime(2026, 12, 6, 12, tzinfo=timezone.utc)
+    assert [c["loc"].rsplit("/", 1)[-1] for c in pick_children(kids, False, today)] == \
+        ["web-2026-11.xml", "web-2026-12.xml", "magazine-2026.xml"]
+
+
+def test_old_entries_skipped(project):
+    old = (NOW - timedelta(days=400)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    stale = ATOM_ALL.replace(T2.encode(), old.encode())
+    report = run_poll(project, fetcher=FakeFetcher(routes(**{config.ALL_FEED: stale})), log=lambda *_: None)
+    by = {s.name: s for s in report.sources}
+    assert by["feed:all"].old == 1 and by["feed:all"].new == 1
+    assert A2 not in Store(project.weeks_dir).articles

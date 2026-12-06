@@ -1,0 +1,38 @@
+{
+  "verified_at": "2026-12-06T17:02:37Z",
+  "feeds": {
+    "all": "https://www.theatlantic.com/feed/all/",
+    "politics": "https://www.theatlantic.com/feed/channel/politics/",
+    "ideas": "https://www.theatlantic.com/feed/channel/ideas/",
+    "culture": "https://www.theatlantic.com/feed/channel/culture/",
+    "technology": "https://www.theatlantic.com/feed/channel/technology/",
+    "science": "https://www.theatlantic.com/feed/channel/science/",
+    "health": "https://www.theatlantic.com/feed/channel/health/",
+    "books": "https://www.theatlantic.com/feed/channel/books/",
+    "family": "https://www.theatlantic.com/feed/channel/family/",
+    "international": "https://www.theatlantic.com/feed/channel/international/",
+    "national": "https://www.theatlantic.com/feed/channel/national/",
+    "economy": "https://www.theatlantic.com/feed/channel/economy/",
+    "education": "https://www.theatlantic.com/feed/channel/education/",
+    "business": "https://www.theatlantic.com/feed/channel/business/",
+    "video": "https://www.theatlantic.com/feed/channel/video/",
+    "podcasts": "https://www.theatlantic.com/feed/channel/podcasts/",
+    "newsletters": "https://www.theatlantic.com/feed/channel/newsletters/",
+    "sexes": "https://www.theatlantic.com/feed/channel/sexes/",
+    "national-security": "https://www.theatlantic.com/feed/channel/national-security/",
+    "personal": "https://www.theatlantic.com/feed/channel/personal/",
+    "letters": "https://www.theatlantic.com/feed/channel/letters/",
+    "events": "https://www.theatlantic.com/feed/channel/events/"
+  },
+  "dropped": {
+    "entertainment": "HTTP 404",
+    "global": "HTTP 404",
+    "magazine": "HTTP 404",
+    "photo": "HTTP 404",
+    "projects": "HTTP 404",
+    "notes": "HTTP 404",
+    "fiction": "HTTP 404",
+    "poetry": "HTTP 404",
+    "jobs": "HTTP 404"
+  }
+}

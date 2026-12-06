@@ -1,0 +1,589 @@
+{
+ "week": "2026-W48",
+ "articles": [
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/chad-harbach-the-brightness-novel/689414/",
+   "title": "Change-Up",
+   "author": "Maggie Doherty",
+   "sections": [
+    "books",
+    "culture",
+    "magazine"
+   ],
+   "published": "2026-11-29T15:00:00Z",
+   "summary": "In his second novel, Chad Harbach shifts his focus from college baseball to the women of Westish College.",
+   "sources": [
+    "feed:books",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/11/poem-leila-greening-fort/689583/",
+   "title": "Fort",
+   "author": "Leila Greening",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-11-29T15:00:00Z",
+   "summary": "A poem",
+   "sources": [
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548/",
+   "title": "Why Have Kids?",
+   "author": "David Brooks",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-11-29T14:00:00Z",
+   "summary": "The philosopher Anastasia Berg argues that declining fertility rates indicate a failure to believe in the future.",
+   "sources": [
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/",
+   "title": "The Tragedy of Prediction Markets",
+   "author": "Marc Novicoff",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-11-29T12:00:00Z",
+   "summary": "Economists expected the wisdom of crowds to be accurate—and to make the world a better place. They were only half right.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/",
+   "title": "Donald Trump, Foreign-Policy Intellectual",
+   "author": "Idrees Kahloon",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-11-29T12:00:00Z",
+   "summary": "His likeliest heirs would turn “America First” nationalism into something more enduring.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national/2026/11/trump-allies-washington-week/689600/",
+   "title": "How Trump Is Shifting America’s Alliances",
+   "author": "The Editors",
+   "sections": [
+    "national"
+   ],
+   "published": "2026-11-28T16:23:01Z",
+   "summary": "Anne Applebaum joined for a special edition of Washington Week With The Atlantic to discuss how the president’s actions may be distancing the country from its democratic allies.",
+   "sources": [
+    "feed:national",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/",
+   "title": "This Winter’s Forecast Could Get Very Weird",
+   "author": "Nora Lowe",
+   "sections": [
+    "science"
+   ],
+   "published": "2026-11-28T14:00:00Z",
+   "summary": "El Niño and the polar vortex are caught in a tug-of-war.",
+   "sources": [
+    "feed:science",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/11/familiar-strangeness-family-home-nostalgia/689592/",
+   "title": "The Familiar Strangeness of Home",
+   "author": "Rafaela Jinich",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-11-28T13:00:00Z",
+   "summary": "The complicated nostalgia of reconnecting with our former self",
+   "sources": [
+    "feed:newsletters"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/aura-farming-modern-cool/689472/",
+   "title": "Maybe She’s Born With It. Maybe It’s Aura Farming.",
+   "author": "Valerie Trapp",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-28T13:00:00Z",
+   "summary": "Online, charisma is something that can be optimized—and lost.",
+   "sources": [
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/",
+   "title": "The Houthis Are the Future of Warfare",
+   "author": "Phillips Payson O’Brien",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-11-28T12:00:00Z",
+   "summary": "The fate of the Saudis holds lessons for the U.S.",
+   "sources": [
+    "feed:ideas"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/",
+   "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+   "author": "Edward Williams",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-11-28T12:00:00Z",
+   "summary": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
+   "sources": [
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/11/old-new-spy-movies-tv/689594/",
+   "title": "The Good Old Days of American Spy Movies and TV",
+   "author": "Tom Nichols",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-11-27T15:30:00Z",
+   "summary": "The heyday of pop-spy mania is well worth revisiting.",
+   "sources": [
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/11/coma-consciousness/689574/",
+   "title": "What We Got Wrong About Comas",
+   "author": "Sarah Zhang",
+   "sections": [
+    "science"
+   ],
+   "published": "2026-11-27T13:00:00Z",
+   "summary": "Some patients may be aware of what’s being said around them.",
+   "sources": [
+    "feed:science",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/the-body-netflix-show-girlhood-catholicism/689595/",
+   "title": "A Little The Crucible. A Little The Craft. A Lot of Catholic Guilt.",
+   "author": "Hillary Kelly",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-26T14:00:00Z",
+   "summary": "Netflix’s religious-teen drama The Body has caused a stir, but its point is surprisingly simple.",
+   "sources": [
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/11/ai-claude-family-dinner/689550/",
+   "title": "This Thanksgiving, I’m Grateful for Claude",
+   "author": "Stephanie H. Murray",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-11-26T13:00:00Z",
+   "summary": "In one important way, AI has transformed my family’s life.",
+   "sources": [
+    "feed:family"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/measles-maha-and-future-disease-america/689567/",
+   "title": "Measles, MAHA, and the Future of Disease in America",
+   "author": "Adam Harris",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-11-26T11:00:00Z",
+   "summary": "How RFK Jr.’s uneasy coalition is fracturing",
+   "sources": [
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/melania-series-elizabeth-holmes-documentary/689588/",
+   "title": "With Melania, We See Nothing",
+   "author": "Sophie Gilbert",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-25T19:28:00Z",
+   "summary": "On the heels of Nathan Fielder’s Elizabeth Holmes project, another documentary proves the impossibility of getting inside its subject’s head.",
+   "sources": [
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/ai-agents-holiday-shopping-muse/689587/",
+   "title": "Here Comes Santa Claude",
+   "author": "Victoria Feng",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-11-25T18:17:00Z",
+   "summary": "Some Americans are about to open holiday gifts that were chosen and purchased entirely by AI agents.",
+   "sources": [
+    "feed:technology"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/david-frum-show-meghan-cox-gurdon-1970s-childhood/689584/",
+   "title": "How Did Any Child Survive the 1970s?",
+   "author": "David Frum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-11-25T18:00:00Z",
+   "summary": "Meghan Cox Gurdon on growing up in the 1970s",
+   "sources": [
+    "feed:podcasts"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/11/gta-vi-grand-theft-auto-art/689572/",
+   "title": "I’m Not Going to Play Grand Theft Auto VI",
+   "author": "Tyler Austin Harper",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-11-25T14:00:00Z",
+   "summary": "For all its lofty aspirations, the latest GTA is still a video game.",
+   "sources": [
+    "feed:family"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/11/hannah-arendt-friendship-model-politics/689579/",
+   "title": "What Could Replace the Trump Style of Politics?",
+   "author": "Gal Beckerman",
+   "sections": [
+    "books"
+   ],
+   "published": "2026-11-25T13:30:00Z",
+   "summary": "After a decade in which political debate has mostly meant pitting one truth against another, it might be time to try a different way.",
+   "sources": [
+    "feed:books"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/oasis-pulp-documentary/689570/",
+   "title": "The Surprising Pleasures of Aging Gracefully",
+   "author": "Vikram Murthi",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-25T13:00:00Z",
+   "summary": "Two new rock-and-roll documentaries make the case for embracing an unknown future.",
+   "sources": [
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/11/wild-turkeys-cities-suburbs-mayhem/689475/",
+   "title": "Wild Turkeys Have Taken Over American Cities",
+   "author": "Tove Danovich",
+   "sections": [
+    "science"
+   ],
+   "published": "2026-11-25T12:00:00Z",
+   "summary": "Their habits are, in many ways, perfectly calibrated to conflict with ours.",
+   "sources": [
+    "feed:science"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/cliff-booth-once-upon-a-time-in-hollywood-sequel-review/689578/",
+   "title": "A Bizarre Sequel to One of Tarantino’s Best Movies",
+   "author": "David Sims",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-25T12:00:00Z",
+   "summary": "The Once Upon a Time in Hollywood follow-up suffers under another director’s very different vision.",
+   "sources": [
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/11/van-hollen-schumer-democrats-senate-leader/689553/",
+   "title": "What Is Chris Van Hollen Doing?",
+   "author": "Madeleine Carlisle, Russell Berman, Jonathan Lemire",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-11-25T10:00:00Z",
+   "summary": "Americans are clamoring for change. Is the Democratic caucus?",
+   "sources": [
+    "feed:politics"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/11/a-better-philosophy-of-gift-giving/689573/",
+   "title": "A Good Gift Is More Ordinary Than You Think",
+   "author": "Ian Bogost",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-11-24T21:10:00Z",
+   "summary": "A better philosophy of gift giving can make the holidays more meaningful.",
+   "sources": [
+    "feed:newsletters"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/11/lutnick-export-control-personal-detail/689562/",
+   "title": "The Agents Howard Lutnick Pulled Off Their Jobs",
+   "author": "Vivian Salama, Shane Harris",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-11-24T20:57:17Z",
+   "summary": "The commerce secretary reassigned them from safeguarding U.S. computer chips to working on his own security detail.",
+   "sources": [
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/what-it-means-to-secure-elections/689048/",
+   "title": "What It Means to Secure Elections",
+   "author": "Anne Applebaum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-11-24T16:00:00Z",
+   "summary": "The Democratic election lawyer Marc Elias explains why one free and fair election does not end the threat to our democracy.",
+   "sources": [
+    "feed:podcasts"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/11/ecuador-drug-cartel-raid-investigation/689558/",
+   "title": "Was a Drug Lord’s Killing in Ecuador Not What It Seemed?",
+   "author": "Missy Ryan, Ashley Parker, Michael Scherer",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-11-24T14:00:12Z",
+   "summary": "The U.S. and Ecuador are conducting joint raids, but now American officials are investigating a possible murder.",
+   "sources": [
+    "feed:national-security"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/edward-gibbon-ancient-rome/689409/",
+   "title": "He Thought About Rome Every Day",
+   "author": "Cullen Murphy",
+   "sections": [
+    "books",
+    "culture",
+    "magazine"
+   ],
+   "published": "2026-11-24T14:00:00Z",
+   "summary": "A lonely misfit in his own time, Edward Gibbon found refuge in a bygone empire.",
+   "sources": [
+    "feed:books",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/health/2026/11/trader-joes-skin-care/689523/",
+   "title": "Trader Joe’s Is the Next Sephora",
+   "author": "Nancy Walecki",
+   "sections": [
+    "health"
+   ],
+   "published": "2026-11-24T12:30:00Z",
+   "summary": "The king of dupes has come for face wash and body butter.",
+   "sources": [
+    "feed:health"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/big-bang-theory-most-streamed/689555/",
+   "title": "The Big Bang Theory: A Theory",
+   "author": "Megan Garber",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-24T12:00:00Z",
+   "summary": "Why a 19-year-old sitcom about the nerdiest of nerds continues to lead the streaming charts",
+   "sources": [
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/ra-nvidia/689551/",
+   "title": "Jensen Huang and Silicon Valley’s Short-Term Thinking",
+   "author": "Hanna Rosin",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-11-24T01:34:03Z",
+   "summary": "The stock market may have rallied, but this scandal is just beginning.",
+   "sources": [
+    "feed:podcasts"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/",
+   "title": "The Economy Is a Hostage Situation",
+   "author": "Charlie Warzel",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-11-23T20:30:51Z",
+   "summary": "America has two choices under Nvidia’s market dominance, and both are bad.",
+   "sources": [
+    "feed:technology"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/silicon-valley-shameless-nvidia/689549/",
+   "title": "A Shameless Valley",
+   "author": "Matteo Wong",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-11-23T19:48:24Z",
+   "summary": "The time it apparently takes to atone for your sins in Silicon Valley: less than two weeks.",
+   "sources": [
+    "feed:technology"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/11/i-play-rocky-biopic-movie-video-village/689544/",
+   "title": "The Endurance of the Rocky Brand",
+   "author": "David Sims",
+   "sections": [
+    "culture",
+    "newsletters"
+   ],
+   "published": "2026-11-23T16:58:26Z",
+   "summary": "Fifty years, many sequels, and one biopic later, the franchise remains easy to like.",
+   "sources": [
+    "feed:culture",
+    "feed:newsletters"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/11/stephen-miller-political-evolution-dostoyevsky-sadomasochism/689540/",
+   "title": "The Political Education of Stephen Miller",
+   "author": "Adam Kirsch",
+   "sections": [
+    "books"
+   ],
+   "published": "2026-11-23T15:00:00Z",
+   "summary": "First he mocked the liberal pieties of his family and his city; then he pledged loyalty to a monstrous creed.",
+   "sources": [
+    "feed:books"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/neoliner-origin-wind-powered-cargo-ship/689402/",
+   "title": "A New Age of Sail",
+   "author": "David A. Graham",
+   "sections": [
+    "magazine",
+    "science"
+   ],
+   "published": "2026-11-23T14:00:00Z",
+   "summary": "My tumultuous journey across the Atlantic on a wind-powered cargo ship",
+   "sources": [
+    "feed:science"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/11/florida-republicans-midterms/689533/",
+   "title": "The Big Reason Florida Is Still Red",
+   "author": "Olga Khazan",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-11-23T12:00:00Z",
+   "summary": "How the state’s COVID-era newcomers helped it defy the midterms’ blue wave",
+   "sources": [
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/11/license-plate-readers-ice/689515/",
+   "title": "A New ICE Surveillance Superpower",
+   "author": "Nick Miroff",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-11-23T11:00:00Z",
+   "summary": "Officers have been using license-plate readers to randomly find more people to arrest.",
+   "sources": [
+    "feed:politics"
+   ],
+   "first_seen": "2026-12-06T17:04:24Z"
+  }
+ ]
+}

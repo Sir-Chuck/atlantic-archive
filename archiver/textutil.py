@@ -8,7 +8,9 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, urlunsplit
 
 _HOST_ALIASES = {"theatlantic.com": "www.theatlantic.com"}
-_ARTICLE_RE = re.compile(r"/archive/\d{4}/\d{2}/")
+# Article paths: /section/2026/12/slug/689668/ (current) or
+# /section/archive/2016/12/slug/510000/ (older).
+_ARTICLE_RE = re.compile(r"/(?:archive/)?(\d{4})/(\d{2})/[^/]+/\d+/?$")
 
 
 def canonical_url(url: str) -> str:
@@ -34,8 +36,13 @@ def is_article_url(url: str) -> bool:
     return bool(_ARTICLE_RE.search(urlsplit(url).path))
 
 
+def url_month(url: str) -> tuple[int, int] | None:
+    m = _ARTICLE_RE.search(urlsplit(url).path)
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
 def section_from_url(url: str) -> str | None:
-    """`/politics/archive/2026/12/slug/123/` -> `politics`."""
+    """`/politics/2026/12/slug/123/` -> `politics`."""
     path = urlsplit(url).path
     if not is_article_url(url):
         return None

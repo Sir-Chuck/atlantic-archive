@@ -12,7 +12,8 @@ nothing to get around the paywall.
 | Step | What happens |
 |---|---|
 | Feeds | Reads `https://www.theatlantic.com/feed/all/` and every section feed in `feeds.json`. |
-| Sitemaps | Reads `robots.txt`, takes the `Sitemap:` lines, and uses the news sitemap when one is listed (otherwise the newest entries of the regular sitemaps). This catches articles the feeds miss. |
+| Sitemaps | Reads `robots.txt`, takes the `Sitemap:` lines (skipping the sponsored-content one), and uses a news sitemap if one is listed. As of December 2026 The Atlantic lists none; its `sitemap.xml` is an index of monthly (`web-2026-12.xml`) and yearly magazine sitemaps, so the poller reads this month's, last month's and this year's magazine sitemap, keeping entries modified in the last 8 days. This catches articles the feeds miss. |
+| Age cutoff | Entries published more than 14 days before a run are skipped (the `old` column). Several section feeds are dormant (`events` last posted in 2014, `personal` in 2023, `sexes` in 2020) and would otherwise fill the archive with years-old weeks. |
 | Dedup | Each article is keyed by its canonical URL: https, `www.` host, query string and fragment removed (so `utm_*` and other tracking parameters disappear), trailing slash. |
 | Merge | An article found in several feeds is stored once, and its section tags (plus the section in its URL) are merged. Feed metadata wins over the sparser sitemap metadata. |
 | Storage | `data/weeks/YYYY-Www.json`, one file per ISO week (weeks are counted in US Eastern time). Small per-week files diff cleanly in git. |
@@ -23,6 +24,8 @@ each section. Each article has a checkbox saved in the browser's
 `localStorage`, and the page has a progress bar and a "Hide reviewed" toggle.
 The layout is a single column that works on a phone. Reviewed marks belong to
 one browser, so marks made on your phone don't show up on your laptop.
+Articles found only in a sitemap have no author or summary, show the date
+without a time, and are labelled "sitemap only".
 
 ### Politeness
 
@@ -35,8 +38,8 @@ one browser, so marks made on your phone don't show up on your laptop.
   minutes of its last recorded run unless you pass `--force`. The margin is 55
   minutes rather than 60 because GitHub starts scheduled runs a few minutes
   late.
-- A normal run makes about 20–35 requests: one per feed, `robots.txt`, and the
-  news sitemap.
+- A normal run makes about 27 requests: 22 feeds, `robots.txt`, the sitemap
+  index and three child sitemaps. It takes about a minute.
 
 ### Failures
 
@@ -45,11 +48,11 @@ timeout or a malformed feed is logged and the run moves on. Each run prints a
 per-source table and a summary line like this:
 
 ```
-source                     status         seen   new merged
-feed:all                   ok               40     3      0
-feed:politics              not-modified      0     0      0
-feed:health                failed            0     0      0  HTTP 500
-sitemap:news.xml           ok              120     1      2
+source                     status         seen   new merged   old
+feed:all                   ok               25     3      0     0
+feed:politics              not-modified      0     0      0     0
+feed:health                failed            0     0      0     0  HTTP 500
+sitemap:sitemap.xml        ok               95     1      2     0
 
 Feeds checked: 14 | sitemaps checked: 1 | new articles: 4 | feeds failed: 1 (feed:health)
 ```

@@ -41,9 +41,21 @@ def _fmt_range(week: str) -> str:
     return f"{left} – {right}"
 
 
-def _fmt_dt(iso: str) -> str:
+def _fmt_dt(iso: str, date_only: bool = False) -> str:
     dt = parse_iso(iso).astimezone(config.TZ)
-    return dt.strftime("%a %b %-d, %-I:%M %p ET")
+    return dt.strftime("%a %b %-d") if date_only else dt.strftime("%a %b %-d, %-I:%M %p ET")
+
+
+def _sitemap_only(a: dict) -> bool:
+    return not any(s.startswith("feed:") for s in a.get("sources", []))
+
+
+def _slug_title(url: str) -> str:
+    """Readable stand-in title from the URL slug, for sitemap-only articles."""
+    parts = [p for p in url.rstrip("/").split("/") if p]
+    slug = parts[-2] if len(parts) >= 2 and parts[-1].isdigit() else parts[-1]
+    words = slug.replace("-", " ").strip()
+    return words[:1].upper() + words[1:]
 
 
 CSS = """
@@ -154,11 +166,15 @@ def render_week(week: str, articles: list[dict], prev_week: str | None, next_wee
         parts.append(f'<section data-section="{escape(s)}" id="s-{escape(s)}">'
                      f"<h2><span>{escape(section_name(s))}</span><small></small></h2>")
         for a in groups[s]:
-            meta = " · ".join(x for x in (escape(a.get("author") or ""), escape(_fmt_dt(a["published"]))) if x)
+            sm_only = _sitemap_only(a)
+            meta = " · ".join(x for x in (escape(a.get("author") or ""),
+                                          escape(_fmt_dt(a["published"], date_only=sm_only))) if x)
+            if sm_only:
+                meta += " · <em>sitemap only (not in any feed)</em>"
             others = [section_name(t) for t in a.get("sections", []) if t != s]
             tags = f'<div class="tags">Also in: {escape(", ".join(others))}</div>' if others else ""
             summary = f'<p class="summary">{escape(a["summary"])}</p>' if a.get("summary") else ""
-            title = escape(a.get("title") or a["url"])
+            title = escape(a.get("title") or _slug_title(a["url"]))
             url = escape(a["url"])
             parts.append(
                 f'<article><input type="checkbox" value="{url}" aria-label="Reviewed: {title}">'
