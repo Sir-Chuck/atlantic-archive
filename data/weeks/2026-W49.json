@@ -2,6 +2,22 @@
  "week": "2026-W49",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/",
+   "title": "SNL Gets Why the Jensen Huang Scandal Is So Addictive",
+   "author": "Michael Tedder",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-06T20:04:24Z",
+   "summary": "The show’s cold open argued that the Nvidia scandal isn’t going away anytime soon—to the benefit of politicians on both sides of the aisle.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T23:27:04Z"
+  },
+  {
    "url": "https://www.theatlantic.com/photography/2026/12/2026-space-telescope-advent-calendar/689604/",
    "title": "",
    "author": "",
@@ -20,12 +36,16 @@
    "title": "The Bookstore",
    "author": "Michael Collier",
    "sections": [
+    "books",
+    "culture",
     "magazine"
    ],
    "published": "2026-12-06T17:00:00Z",
    "summary": "A poem",
    "sources": [
-    "feed:all"
+    "feed:all",
+    "feed:books",
+    "feed:culture"
    ],
    "first_seen": "2026-12-06T17:04:24Z"
   },
@@ -412,6 +432,20 @@
    "first_seen": "2026-12-06T17:04:24Z"
   },
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/11/books-briefing-benefits-reading-incalculable/689527/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-04T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T23:27:04Z"
+  },
+  {
    "url": "https://www.theatlantic.com/photography/2026/12/day-4-2026-space-telescope-advent-calendar-nebula-close/689627/",
    "title": "A Nebula Close-Up",
    "author": "Alan Taylor",
@@ -684,6 +718,20 @@
     "sitemap"
    ],
    "first_seen": "2026-12-06T17:04:24Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/11/daniel-sanchez-prairieland-ice-protest/689372/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-03T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-06T23:27:04Z"
   },
   {
    "url": "https://www.theatlantic.com/photography/2026/12/day-3-2026-space-telescope-advent-calendar-bright-view-saturn/689626/",
