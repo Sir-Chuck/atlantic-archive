@@ -6,11 +6,13 @@
    "title": "The Benefits of Reading Are Incalculable",
    "author": "Emma Sarappo",
    "sections": [
+    "books",
     "newsletters"
    ],
    "published": "2026-11-20T16:50:00Z",
    "summary": "Books can alter a life, undermine foundational beliefs, even change the world.",
    "sources": [
+    "feed:books",
     "feed:newsletters",
     "sitemap"
    ],
