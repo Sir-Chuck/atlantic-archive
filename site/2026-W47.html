@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>The Atlantic 2026-W47</title><style>
+:root{--fg:#1a1a1a;--muted:#666;--bg:#fbfaf7;--card:#fff;--line:#e6e2d9;--accent:#b3261e;--done:#9a9a9a}
+@media (prefers-color-scheme:dark){:root{--fg:#ececec;--muted:#a3a3a3;--bg:#141414;--card:#1d1d1d;--line:#333;--accent:#ff8a80;--done:#777}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 Georgia,"Times New Roman",serif;color:var(--fg);background:var(--bg);-webkit-text-size-adjust:100%}
+main{max-width:46rem;margin:0 auto;padding:1rem 1rem 4rem}
+h1{font-size:1.6rem;margin:.5rem 0 .25rem;line-height:1.2}
+h2{font:700 .8rem/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:2rem 0 .5rem;padding-bottom:.35rem;border-bottom:2px solid var(--accent);display:flex;justify-content:space-between;gap:.5rem}
+h2 small{color:var(--muted);font-weight:400;letter-spacing:0}
+a{color:inherit}
+.sub,.meta,nav,.bar,.toc,.tags{font-family:system-ui,-apple-system,sans-serif}
+.sub{color:var(--muted);margin:0 0 1rem;font-size:.95rem}
+nav{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;margin-bottom:.5rem}
+nav a{text-decoration:none;color:var(--accent)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;font-size:.9rem}
+.bar progress{flex:1 1 8rem;height:.5rem;accent-color:var(--accent)}
+.bar label{white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0 0;padding:0;list-style:none;font-size:.85rem}
+.toc a{display:inline-block;padding:.2rem .6rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:var(--card)}
+article{display:flex;gap:.75rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+article input{flex:0 0 auto;width:1.35rem;height:1.35rem;margin:.2rem 0 0;accent-color:var(--accent)}
+article .body{min-width:0;flex:1}
+article h3{font-size:1.1rem;line-height:1.3;margin:0 0 .2rem}
+article h3 a{text-decoration:none}
+article h3 a:hover{text-decoration:underline}
+.meta{font-size:.82rem;color:var(--muted);margin-bottom:.35rem}
+.summary{margin:0;font-size:.97rem}
+.tags{font-size:.72rem;color:var(--muted);margin-top:.3rem}
+article.done h3,article.done .summary{color:var(--done)}
+body.hide-done article.done{display:none}
+table{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:.95rem}
+td,th{text-align:left;padding:.55rem .25rem;border-bottom:1px solid var(--line)}
+td.n{text-align:right;color:var(--muted)}
+footer{margin-top:2rem;font:.8rem system-ui,sans-serif;color:var(--muted)}
+</style></head>
+<body><main>
+<nav><a href="index.html">All weeks</a><span><a href="2026-W48.html">2026-W48 →</a></span></nav>
+<h1>The Atlantic, 2026-W47</h1>
+<p class="sub">Nov 16 – 22, 2026 · 1 articles · <a href="2026-W47.csv">CSV</a></p>
+<div class="bar"><progress id="progress" value="0" max="1"></progress><span id="count"></span><label><input type="checkbox" id="hide"> Hide reviewed</label></div>
+<ul class="toc"><li><a href="#s-newsletters">Newsletters (1)</a></li></ul>
+<section data-section="newsletters" id="s-newsletters"><h2><span>Newsletters</span><small></small></h2>
+<article><input type="checkbox" value="https://www.theatlantic.com/newsletters/2026/11/books-briefing-benefits-reading-incalculable/689527/" aria-label="Reviewed: The Benefits of Reading Are Incalculable"><div class="body"><h3><a href="https://www.theatlantic.com/newsletters/2026/11/books-briefing-benefits-reading-incalculable/689527/" target="_blank" rel="noopener">The Benefits of Reading Are Incalculable</a></h3><div class="meta">Emma Sarappo · Fri Nov 20, 11:50 AM ET</div><p class="summary">Books can alter a life, undermine foundational beliefs, even change the world.</p></div></article>
+</section>
+<footer>Metadata from The Atlantic’s public RSS feeds and sitemaps. Reviewed marks are stored in this browser only.</footer>
+</main><script>
+(function(){
+  var KEY='atlantic-reviewed:';
+  var boxes=[].slice.call(document.querySelectorAll('article input[type=checkbox]'));
+  var bar=document.getElementById('progress'), txt=document.getElementById('count');
+  function sync(){
+    var done=0;
+    boxes.forEach(function(b){b.closest('article').classList.toggle('done',b.checked);if(b.checked)done++;});
+    bar.max=boxes.length;bar.value=done;txt.textContent=done+' / '+boxes.length+' reviewed';
+    document.querySelectorAll('section[data-section]').forEach(function(s){
+      var bs=s.querySelectorAll('input[type=checkbox]'),d=0;bs.forEach(function(b){if(b.checked)d++;});
+      s.querySelector('h2 small').textContent=d+'/'+bs.length;
+    });
+  }
+  boxes.forEach(function(b){
+    try{b.checked=localStorage.getItem(KEY+b.value)==='1';}catch(e){}
+    b.addEventListener('change',function(){
+      try{if(b.checked)localStorage.setItem(KEY+b.value,'1');else localStorage.removeItem(KEY+b.value);}catch(e){}
+      sync();
+    });
+  });
+  var hide=document.getElementById('hide');
+  try{hide.checked=localStorage.getItem('atlantic-hide-done')==='1';}catch(e){}
+  function applyHide(){document.body.classList.toggle('hide-done',hide.checked);
+    try{localStorage.setItem('atlantic-hide-done',hide.checked?'1':'0');}catch(e){}}
+  hide.addEventListener('change',applyHide);applyHide();
+  window.addEventListener('storage',function(){boxes.forEach(function(b){try{b.checked=localStorage.getItem(KEY+b.value)==='1';}catch(e){}});sync();});
+  sync();
+})();
+</script></body></html>
