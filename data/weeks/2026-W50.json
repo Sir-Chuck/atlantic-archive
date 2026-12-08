@@ -2,6 +2,166 @@
  "week": "2026-W50",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/kennedy-center-honors-capital-one-arena/689704/",
+   "title": "A Very Trumpy Kennedy Center Honors",
+   "author": "Alexandra Petri",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-08T18:19:00Z",
+   "summary": "A dispatch from a Frankenstein’s monster of an evening at the Capital One Arena",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/authoritarian-foreign-policy-is-bad-for-our-health/689700/",
+   "title": "Authoritarian Foreign Policy Is Bad for Our Health",
+   "author": "Anne Applebaum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-08T16:00:00Z",
+   "summary": "It’s not too late to undo the damage of Robert F. Kennedy Jr.’s public-health policies.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-8-2026-space-telescope-advent-calendar-gravitational-lens/689631/",
+   "title": "A Gravitational Lens",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-08T15:43:32Z",
+   "summary": "Day 8 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/border-security-democrats-congress/689672/",
+   "title": "Border-Security Democrats Are Here, and They Are Vague",
+   "author": "Nick Miroff",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-08T14:02:00Z",
+   "summary": "Many lawmakers now support “strong borders,” but the party hasn’t explained what that means.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/grand-theft-auto-6-relationships/689698/",
+   "title": "Grand Theft Auto VI Is All About Love",
+   "author": "Sophia Nguyen",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-08T13:00:00Z",
+   "summary": "The blockbuster video game might just be the best thing for your relationship.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/2026-photos-how-first-months-unfolded/689694/",
+   "title": "2026 in Photos: How the First Months Unfolded",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-08T12:30:00Z",
+   "summary": "A look at some of the most memorable events of early 2026, including the Winter Olympics in Italy, protests against ICE and the Trump administration in the United States, and much more",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/ukraine-military-ai-technology/689695/",
+   "title": "Ukraine’s Next Revolution in Warfare",
+   "author": "Anna Nemtsova",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-08T12:30:00Z",
+   "summary": "AI is guiding a growing share of battlefield decisions, and could soon make many of them itself.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/the-commons/689411/",
+   "title": "‘Mathematics for Social Justice’ Isn’t ‘Slop’",
+   "author": "The Atlantic",
+   "sections": [
+    "letters",
+    "magazine"
+   ],
+   "published": "2026-12-08T12:00:00Z",
+   "summary": "Readers respond to our September 2026 cover story and more.",
+   "sources": [
+    "feed:all",
+    "feed:letters"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/01/texas-anti-muslim-politics/689400/",
+   "title": "The Texans Who See Sharia Law Around Every Corner",
+   "author": "Idrees Kahloon",
+   "sections": [
+    "ideas",
+    "magazine",
+    "politics"
+   ],
+   "published": "2026-12-08T12:00:00Z",
+   "summary": "How paranoia about Islam took over the state’s politics",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "feed:politics"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/best-movies-2026-the-odyssey-all-of-a-sudden/689460/",
+   "title": "The 10 Best Movies of 2026",
+   "author": "David Sims",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-08T12:00:00Z",
+   "summary": "This year, Hollywood lured theatergoers back with cinematic triumphs of all sorts.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-08T21:27:02Z"
+  },
+  {
    "url": "https://www.theatlantic.com/podcasts/2026/12/ra-future-of-maga/689697/",
    "title": "Trump Is Losing His Grip on MAGA Republicans",
    "author": "Adam Harris",
