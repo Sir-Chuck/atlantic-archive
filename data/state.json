@@ -1,10 +1,10 @@
 {
  "http_cache": {
   "https://www.theatlantic.com/feed/all/": {
-   "last_modified": "Mon, 07 Dec 2026 22:31:00 GMT"
+   "last_modified": "Tue, 08 Dec 2026 01:41:56 GMT"
   },
   "https://www.theatlantic.com/feed/channel/books/": {
-   "last_modified": "Mon, 07 Dec 2026 22:31:00 GMT"
+   "last_modified": "Tue, 08 Dec 2026 00:47:25 GMT"
   },
   "https://www.theatlantic.com/feed/channel/business/": {
    "last_modified": "Tue, 25 Aug 2026 13:06:16 GMT"
@@ -31,7 +31,7 @@
    "last_modified": "Mon, 07 Dec 2026 21:07:16 GMT"
   },
   "https://www.theatlantic.com/feed/channel/international/": {
-   "last_modified": "Sun, 06 Dec 2026 14:00:45 GMT"
+   "last_modified": "Tue, 08 Dec 2026 00:45:24 GMT"
   },
   "https://www.theatlantic.com/feed/channel/letters/": {
    "last_modified": "Tue, 10 Nov 2026 12:00:56 GMT"
@@ -43,16 +43,16 @@
    "last_modified": "Sat, 05 Dec 2026 15:09:10 GMT"
   },
   "https://www.theatlantic.com/feed/channel/newsletters/": {
-   "last_modified": "Mon, 07 Dec 2026 18:06:08 GMT"
+   "last_modified": "Mon, 07 Dec 2026 23:36:13 GMT"
   },
   "https://www.theatlantic.com/feed/channel/personal/": {
    "last_modified": "Fri, 06 Feb 2026 21:16:06 GMT"
   },
   "https://www.theatlantic.com/feed/channel/podcasts/": {
-   "last_modified": "Sun, 06 Dec 2026 15:23:58 GMT"
+   "last_modified": "Tue, 08 Dec 2026 01:41:56 GMT"
   },
   "https://www.theatlantic.com/feed/channel/politics/": {
-   "last_modified": "Mon, 07 Dec 2026 17:39:14 GMT"
+   "last_modified": "Tue, 08 Dec 2026 00:46:37 GMT"
   },
   "https://www.theatlantic.com/feed/channel/science/": {
    "last_modified": "Mon, 07 Dec 2026 21:26:18 GMT"
@@ -67,14 +67,14 @@
    "last_modified": "Fri, 21 Nov 2025 01:48:29 GMT"
   },
   "https://www.theatlantic.com/sitemaps/magazine-2026.xml": {
-   "last_modified": "Mon, 07 Dec 2026 21:07:16 GMT"
+   "last_modified": "Tue, 08 Dec 2026 03:41:27 GMT"
   },
   "https://www.theatlantic.com/sitemaps/web-2026-11.xml": {
    "last_modified": "Mon, 07 Dec 2026 17:44:31 GMT"
   },
   "https://www.theatlantic.com/sitemaps/web-2026-12.xml": {
-   "last_modified": "Mon, 07 Dec 2026 21:46:17 GMT"
+   "last_modified": "Tue, 08 Dec 2026 01:41:56 GMT"
   }
  },
- "last_poll": "2026-12-07T23:00:01Z"
+ "last_poll": "2026-12-08T08:18:12Z"
 }
