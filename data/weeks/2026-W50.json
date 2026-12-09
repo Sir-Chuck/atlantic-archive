@@ -2,6 +2,70 @@
  "week": "2026-W50",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/politics/2026/12/2028-presidential-election-democrats/689712/",
+   "title": "Does Anyone Out There Want to Be President?",
+   "author": "Jonathan Lemire, Russell Berman, Matt Viser",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-09T02:13:00Z",
+   "summary": "The Democratic Party’s biggest stars might not run for the country’s top job.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-09T06:49:26Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/san-antonio-ice-shooting-taser/689714/",
+   "title": "An ICE Officer Grabbed the Wrong Weapon",
+   "author": "Nick Miroff",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-09T01:01:37Z",
+   "summary": "His body camera was off as he shot a fleeing man in the back.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-09T06:49:26Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/trump-pardon-billie-holiday/689711/",
+   "title": "The Irony of One of Trump’s Recent Pardons",
+   "author": "David A. Graham",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-08T22:53:00Z",
+   "summary": "Billie Holiday is a worthy recipient of posthumous forgiveness, but the White House is pursuing the same policies that ensnared her.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-09T06:49:26Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/trump-kennedy-center-honors/689707/",
+   "title": "The Trump Show No More",
+   "author": "Janay Kingsberry",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-08T21:56:00Z",
+   "summary": "A subdued Kennedy Center Honors showed the limits of the president’s cultural power.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-09T06:49:26Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/kennedy-center-honors-capital-one-arena/689704/",
    "title": "A Very Trumpy Kennedy Center Honors",
    "author": "Alexandra Petri",
