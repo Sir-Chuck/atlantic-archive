@@ -2,6 +2,38 @@
  "week": "2026-W50",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2026/12/liang-new-york-subway-murder-reactions/689725/",
+   "title": "Dehumanizing People and Ignoring Crime Aren’t the Only Options",
+   "author": "Anand Giridharadas",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-10T10:30:00Z",
+   "summary": "The New York subway is America.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-10T11:21:05Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/",
+   "title": "Wall Street Won’t Sleep",
+   "author": "Will Gottsegen",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-10T00:52:00Z",
+   "summary": "The New York Stock Exchange and Nasdaq are now trading 23 hours a day, five days a week. The new hours pose risks for both traders and companies.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-10T11:21:05Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/trump-fed-interest-rates/689728/",
    "title": "Trump Can’t Bully the Fed",
    "author": "Jonathan Chait",
