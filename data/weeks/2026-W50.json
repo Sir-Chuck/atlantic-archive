@@ -2,6 +2,84 @@
  "week": "2026-W50",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/national/2026/12/leadership-congress-washington-week/689764/",
+   "title": "What Leadership Shifts Could Mean for Congress",
+   "author": "The Editors",
+   "sections": [
+    "national"
+   ],
+   "published": "2026-12-12T14:49:07Z",
+   "summary": "Panelists on Washington Week With The Atlantic joined to discuss whether a generational shift among lawmakers could be approaching.",
+   "sources": [
+    "feed:all"
+   ],
+   "first_seen": "2026-12-12T14:55:01Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/",
+   "title": "So I Hired an AI Wife",
+   "author": "Ashley Parker",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-12T13:57:51Z",
+   "summary": "It was surprisingly effective—but having a bot as the middleman between my family and me was disturbing.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-12T14:55:01Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/fiction-experience-reality-books/689760/",
+   "title": "The Best Way to Inhabit Someone Else’s World",
+   "author": "Rafaela Jinich",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-12T13:00:00Z",
+   "summary": "Fiction can change the way we experience reality.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-12T14:55:01Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/chuck-schumer-imaginary-constituents/689762/",
+   "title": "Chuck Schumer’s Imaginary Constituents",
+   "author": "Alexandra Petri",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-12T12:00:00Z",
+   "summary": "Meet Joe Bailey, who has long been a proxy for Schumer’s real constituents.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-12T14:55:01Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/",
+   "title": "The Austerity Economy Is Coming",
+   "author": "Ryan Avent",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-12T12:00:00Z",
+   "summary": "Holiday shopping will soon feel very different.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-12T14:55:01Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/trumps-bet-jensen-huang-souring/689763/",
    "title": "Trump’s Bet on Huang Is Souring Before Our Eyes",
    "author": "David A. Graham",
@@ -12,7 +90,8 @@
    "summary": "Congress, public opinion, and even the stock market have turned against the Nvidia CEO. What accounts for President Trump’s unusually steadfast support for him?",
    "sources": [
     "feed:all",
-    "feed:newsletters"
+    "feed:newsletters",
+    "sitemap"
    ],
    "first_seen": "2026-12-11T23:43:33Z"
   },
