@@ -2,6 +2,85 @@
  "week": "2026-W50",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/culture/2026/12/snl-dysfuctional-family-holiday-song/689766/",
+   "title": "SNL Has a Jingle for Your Dysfunctional-Family Holiday",
+   "author": "Paula Mejía",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-13T17:57:00Z",
+   "summary": "In a chipper song, it traded joy for eye rolls and angst.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-13T21:55:32Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-13-2026-space-telescope-advent-calendar-red-spider/689736/",
+   "title": "The Red Spider",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-13T15:33:19Z",
+   "summary": "Day 13 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-13T21:55:32Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721/",
+   "title": "What Does It Mean to Believe?",
+   "author": "David Brooks",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-13T14:00:00Z",
+   "summary": "For the poet Christian Wiman, belief is what you do even when your faith wavers.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-13T21:55:32Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/12/ai-chatbot-kid-confidant/689713/",
+   "title": "When Your Child Trusts AI More Than They Trust You",
+   "author": "Russell Shaw",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-12-13T13:00:00Z",
+   "summary": "A growing number of kids are using chatbots for help with their toughest problems.",
+   "sources": [
+    "feed:all",
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-13T21:55:32Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/",
+   "title": "How Russia Began Thinking the Unthinkable Again",
+   "author": "Robert Kagan",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-13T12:00:00Z",
+   "summary": "A direct attack on a NATO country could be right around the corner.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-13T21:55:32Z"
+  },
+  {
    "url": "https://www.theatlantic.com/photography/2026/12/day-12-2026-space-telescope-advent-calendar-black-eye-galaxy/689635/",
    "title": "The Black Eye Galaxy",
    "author": "Alan Taylor",
