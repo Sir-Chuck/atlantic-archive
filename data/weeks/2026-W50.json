@@ -2,6 +2,37 @@
  "week": "2026-W50",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-12-2026-space-telescope-advent-calendar-black-eye-galaxy/689635/",
+   "title": "The Black Eye Galaxy",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-12T16:53:24Z",
+   "summary": "Day 12 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-13T05:59:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/red-cross-trump/689765/",
+   "title": "Trump’s Most Brazen D.C. Land Grab",
+   "author": "Dorothy Robyn",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-12T16:18:00Z",
+   "summary": "Taking over the Red Cross building is far-fetched enough for the president to try.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-13T05:59:56Z"
+  },
+  {
    "url": "https://www.theatlantic.com/national/2026/12/leadership-congress-washington-week/689764/",
    "title": "What Leadership Shifts Could Mean for Congress",
    "author": "The Editors",
@@ -11,7 +42,9 @@
    "published": "2026-12-12T14:49:07Z",
    "summary": "Panelists on Washington Week With The Atlantic joined to discuss whether a generational shift among lawmakers could be approaching.",
    "sources": [
-    "feed:all"
+    "feed:all",
+    "feed:national",
+    "sitemap"
    ],
    "first_seen": "2026-12-12T14:55:01Z"
   },
