@@ -1,0 +1,184 @@
+{
+ "week": "2026-W51",
+ "articles": [
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/ra-global-far-right/689775/",
+   "title": "How the U.S. Prompted the Rise of the Global Far Right",
+   "author": "Adam Harris",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-15T00:26:28Z",
+   "summary": "Anne Applebaum explains the dizzying shifts in the international order",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/mosque-shooting-wisconsin-gun-rights-islamophobia/689783/",
+   "title": "The Second Amendment Hypocrites",
+   "author": "David A. Graham",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-14T23:42:00Z",
+   "summary": "Some gun-rights advocates seem to prioritize bigotry over their belief in the right to carry.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/hegseth-trump-canada-alienation/689769/",
+   "title": "Canada Will Not Be Bullied",
+   "author": "David Frum",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-14T18:21:00Z",
+   "summary": "Pete Hegseth doubles down on a losing approach with America’s erstwhile friend.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/trump-stephen-miller-immigration/689759/",
+   "title": "An Early Test for Trump and Miller: Immigration",
+   "author": "Michael Scherer, Ashley Parker",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-14T17:30:00Z",
+   "summary": "Although the two have long been aligned on immigration policy, key differences in their stances could be consequential.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/biden-trump-israel-iran-gaza/689733/",
+   "title": "The Foreign-Policy Hubris of Biden and Trump",
+   "author": "Nancy A. Youssef",
+   "sections": [
+    "books",
+    "national-security"
+   ],
+   "published": "2026-12-14T16:48:21Z",
+   "summary": "Joe Biden’s Gaza policy and Donald Trump’s war with Iran show the danger of presidents who surround themselves with yes-men.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/xi-trump-relationship-breakdown/689761/",
+   "title": "Trump’s Weakness Is a Problem for China",
+   "author": "Michael Schuman",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-14T15:53:00Z",
+   "summary": "Eyes are on how Xi Jinping treats his host at the G20 summit this week.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-14-2026-space-telescope-advent-calendar-cosmic-cat/689737/",
+   "title": "A Cosmic Cat",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-14T15:36:34Z",
+   "summary": "Day 14 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/poem-katie-peterson-winter-bed/689735/",
+   "title": "The Winter Bed",
+   "author": "Katie Peterson",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-14T14:07:00Z",
+   "summary": "A poem",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757/",
+   "title": "The Pro-Chinese Communists Guiding the Data-Center Revolt",
+   "author": "Marc Novicoff",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-14T12:00:00Z",
+   "summary": "A Marxist-Leninist organization with about 4,000 members has played a role in dozens if not hundreds of data-center fights across the country.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/12/celibacy-women-sex-life/689755/",
+   "title": "I Was Celibate for More Than 10 Years",
+   "author": "Anna Holmes",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-12-14T12:00:00Z",
+   "summary": "It made me better at sex—and life.",
+   "sources": [
+    "feed:all",
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/evangelicals-trump/689767/",
+   "title": "Evangelicals Suddenly Discover That Trump Might Not Be Perfect",
+   "author": "Peter Wehner",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-14T11:00:00Z",
+   "summary": "As the president’s grip on power weakens, leading members of the movement are belatedly re-embracing their principles.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-15T07:45:40Z"
+  }
+ ]
+}
