@@ -2,6 +2,85 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/",
+   "title": "The Federal Government Tried to Avoid This Prosecution",
+   "author": "Quinta Jurecic",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-16T20:30:25Z",
+   "summary": "Minnesota is trying to seek justice for Alex Pretti’s death—and the Trump administration can’t possibly be happy about it.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T23:07:05Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-china-nvidia-commerce/689795/",
+   "title": "The Better-Late-Than-Never China Hawk",
+   "author": "Vivian Salama",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-16T18:42:01Z",
+   "summary": "The commerce secretary faces a Senate grilling tomorrow over illegal chip exports to China.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T23:07:05Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-jonathan-shaub-trump-stop-congress-investigating/689796/",
+   "title": "How Trump Could Stop Congress From Investigating",
+   "author": "David Frum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-16T18:00:00Z",
+   "summary": "Jonathan Shaub on how Trump could block congressional investigations and whether impeachment is inevitable.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T23:07:05Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/",
+   "title": "Trump Is Just Reading Putin’s Lines",
+   "author": "Anne Applebaum",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-16T16:41:48Z",
+   "summary": "The president’s “gut” enables Russia’s continuing aggression.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T23:07:05Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-16-2026-space-telescope-advent-calendar-galactic-interior/689739/",
+   "title": "A Galactic Interior",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-16T16:10:34Z",
+   "summary": "Day 16 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T23:07:05Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/us-senate-filibuster-legislation/689792/",
    "title": "Don’t Eliminate the Filibuster—Fix It",
    "author": "Norm Ornstein",
@@ -12,9 +91,28 @@
    "summary": "A filibuster is a valuable tool for extreme cases. But the current rule gives far too much power to the party in the minority.",
    "sources": [
     "feed:all",
-    "feed:ideas"
+    "feed:ideas",
+    "sitemap"
    ],
    "first_seen": "2026-12-16T15:28:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
+   "title": "The Literary Industry Is Destroying Its Own Credibility",
+   "author": "Gilad Edelman",
+   "sections": [
+    "books",
+    "ideas"
+   ],
+   "published": "2026-12-16T14:20:00Z",
+   "summary": "People who claim that AI detectors don’t work are the best friends a chatbot author could ask for.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T23:07:05Z"
   },
   {
    "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literaruture-denial/689790/",
