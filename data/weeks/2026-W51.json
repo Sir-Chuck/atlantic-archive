@@ -2,6 +2,103 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2026/12/us-senate-filibuster-legislation/689792/",
+   "title": "Don’t Eliminate the Filibuster—Fix It",
+   "author": "Norm Ornstein",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-16T15:05:39Z",
+   "summary": "A filibuster is a valuable tool for extreme cases. But the current rule gives far too much power to the party in the minority.",
+   "sources": [
+    "feed:all",
+    "feed:ideas"
+   ],
+   "first_seen": "2026-12-16T15:28:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literaruture-denial/689790/",
+   "title": "The Literary Industry Is Destroying Its Own Credibility",
+   "author": "Gilad Edelman",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-16T14:20:00Z",
+   "summary": "People who claim that AI detectors don’t work are the best friends a chatbot author could ask for.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T15:28:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/trump-gold-statue-g20/689793/",
+   "title": "Trump’s 15-Foot Golden Idol Is an International Embarrassment",
+   "author": "Tom Nichols",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-16T13:05:51Z",
+   "summary": "The president may not understand the cultural context of his statue, but world leaders attending the G20 in Doral, Florida, surely do.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T15:28:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/latin-america-argentina-colombia-trials/689782/",
+   "title": "An Echo of Atrocities Past",
+   "author": "Kevin Sieff",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-16T12:00:00Z",
+   "summary": "As Latin American courts adjudicate decades-old killings, new accusations are emerging.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T15:28:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/best-tv-shows-2026-the-pitt-dancing-with-the-stars/689459/",
+   "title": "The 12 Best TV Shows of 2026",
+   "author": "Megan Garber, Sophie Gilbert, Shirley Li",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-16T12:00:00Z",
+   "summary": "A year of high-stress, and high-relief, television",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T15:28:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/02/pentagon-defense-generals-firings-iran/689774/",
+   "title": "Indefensible",
+   "author": "Missy Ryan, Nancy A. Youssef",
+   "sections": [
+    "magazine",
+    "national-security",
+    "politics"
+   ],
+   "published": "2026-12-16T11:00:00Z",
+   "summary": "Pete Hegseth has waged war on America’s armed forces.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "feed:politics"
+   ],
+   "first_seen": "2026-12-16T15:28:35Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/minnesota-funding-cuts-trump/689791/",
    "title": "Trump’s Revenge on Minnesota",
    "author": "David A. Graham",
