@@ -2,6 +2,164 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/minnesota-funding-cuts-trump/689791/",
+   "title": "Trump’s Revenge on Minnesota",
+   "author": "David A. Graham",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-15T23:10:00Z",
+   "summary": "The president’s latest attempt to strip federal assistance from a state that voted for Democrats may be his most egregious.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/avengers-doomsday-movie-review/689784/",
+   "title": "Well, It Could Be Worse",
+   "author": "David Sims",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-15T23:00:00Z",
+   "summary": "Avengers: Doomsday is indefensible as cinema, but fun enough as story clean-up.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/manet-firing-squad/689719/",
+   "title": "An Execution That Haunted Artists and Writers for 150 Years",
+   "author": "Sebastian Smee",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-15T18:02:00Z",
+   "summary": "Édouard Manet fixated on a macabre killing—and made a frank, unblinking depiction of a death by firing squad.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-15-2026-space-telescope-advent-calendar-exposed-cranium-nebula/689738/",
+   "title": "The ‘Exposed Cranium’ Nebula",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-15T16:35:19Z",
+   "summary": "Day 15 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/how-to-end-the-tech-oligarchy/689771/",
+   "title": "How to End the Tech Oligarchy",
+   "author": "Anne Applebaum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-15T16:00:00Z",
+   "summary": "Can the new Congress place the national interest over the interests of Silicon Valley billionaires?",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/",
+   "title": "The Least Heroic Form of Government",
+   "author": "Adam Kirsch",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-15T14:00:00Z",
+   "summary": "Before Charles de Gaulle was an airport, he was a scrappy underdog.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/winners-2026-international-landscape-photographer-year/689779/",
+   "title": "Winners of the 2026 International Landscape Photographer of the Year",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-15T13:00:00Z",
+   "summary": "A collection of winners and selected images from the competition’s “Top 101” group, chosen from more than 3,700 entries by professional and amateur photographers around the world",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/ai-reading-paranoia/689770/",
+   "title": "Is This Book Trying to Trick Me?",
+   "author": "Sophie Haigney",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-15T12:30:00Z",
+   "summary": "Readers can no longer assume that a piece of text was written by humans, marking a revolution in our relationship with language.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/paul-goldberger-what-makes-cities-work-book-review/689776/",
+   "title": "The Wrong Question to Ask About Cities",
+   "author": "David L. Ulin",
+   "sections": [
+    "books"
+   ],
+   "published": "2026-12-15T12:00:00Z",
+   "summary": "What makes a metropolis work is not how it’s designed, but how it’s used.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/israel-new-government-eisenkot/689777/",
+   "title": "The Power of the Tongue",
+   "author": "Eliot A. Cohen",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-15T11:00:00Z",
+   "summary": "Speeches by two Israeli politicians are reminders of the effectiveness of political rhetoric.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-16T03:47:56Z"
+  },
+  {
    "url": "https://www.theatlantic.com/podcasts/2026/12/ra-global-far-right/689775/",
    "title": "How the U.S. Prompted the Rise of the Global Far Right",
    "author": "Adam Harris",
