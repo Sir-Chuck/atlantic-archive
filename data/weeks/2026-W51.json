@@ -2,6 +2,38 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/",
+   "title": "We’re About to Find Out Whether AI Companies Believe Their Own Warnings",
+   "author": "Will Oremus",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-17T01:59:00Z",
+   "summary": "A new lawsuit is putting Silicon Valley’s rhetoric to the test.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-17T03:19:14Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/democrats-social-safety-one-big-beautiful-bill-act/689804/",
+   "title": "Democrats Don’t Have the Tools to Fix the Social Safety Net",
+   "author": "Will Gottsegen",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-16T23:23:00Z",
+   "summary": "The party wants to roll back elements of Trump’s signature domestic-policy legislation. It’s not so simple.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-17T03:19:14Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/",
    "title": "The Federal Government Tried to Avoid This Prosecution",
    "author": "Quinta Jurecic",
