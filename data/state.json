@@ -1,7 +1,7 @@
 {
  "http_cache": {
   "https://www.theatlantic.com/feed/all/": {
-   "last_modified": "Fri, 18 Dec 2026 00:40:45 GMT"
+   "last_modified": "Fri, 18 Dec 2026 15:35:12 GMT"
   },
   "https://www.theatlantic.com/feed/channel/books/": {
    "last_modified": "Thu, 17 Dec 2026 20:58:43 GMT"
@@ -28,22 +28,22 @@
    "last_modified": "Thu, 17 Dec 2026 19:39:36 GMT"
   },
   "https://www.theatlantic.com/feed/channel/ideas/": {
-   "last_modified": "Thu, 17 Dec 2026 16:22:14 GMT"
+   "last_modified": "Fri, 18 Dec 2026 15:00:21 GMT"
   },
   "https://www.theatlantic.com/feed/channel/international/": {
-   "last_modified": "Tue, 15 Dec 2026 23:55:03 GMT"
+   "last_modified": "Fri, 18 Dec 2026 13:12:49 GMT"
   },
   "https://www.theatlantic.com/feed/channel/letters/": {
    "last_modified": "Tue, 08 Dec 2026 12:01:57 GMT"
   },
   "https://www.theatlantic.com/feed/channel/national-security/": {
-   "last_modified": "Thu, 17 Dec 2026 23:51:18 GMT"
+   "last_modified": "Fri, 18 Dec 2026 14:32:18 GMT"
   },
   "https://www.theatlantic.com/feed/channel/national/": {
    "last_modified": "Sat, 12 Dec 2026 14:49:08 GMT"
   },
   "https://www.theatlantic.com/feed/channel/newsletters/": {
-   "last_modified": "Fri, 18 Dec 2026 00:37:20 GMT"
+   "last_modified": "Fri, 18 Dec 2026 12:09:10 GMT"
   },
   "https://www.theatlantic.com/feed/channel/personal/": {
    "last_modified": "Fri, 06 Feb 2026 21:16:06 GMT"
@@ -52,7 +52,7 @@
    "last_modified": "Thu, 17 Dec 2026 14:51:41 GMT"
   },
   "https://www.theatlantic.com/feed/channel/politics/": {
-   "last_modified": "Thu, 17 Dec 2026 00:10:55 GMT"
+   "last_modified": "Fri, 18 Dec 2026 15:35:12 GMT"
   },
   "https://www.theatlantic.com/feed/channel/science/": {
    "last_modified": "Thu, 10 Dec 2026 20:31:57 GMT"
@@ -73,8 +73,8 @@
    "last_modified": "Thu, 17 Dec 2026 20:41:52 GMT"
   },
   "https://www.theatlantic.com/sitemaps/web-2026-12.xml": {
-   "last_modified": "Fri, 18 Dec 2026 00:40:45 GMT"
+   "last_modified": "Fri, 18 Dec 2026 14:32:18 GMT"
   }
  },
- "last_poll": "2026-12-18T01:32:44Z"
+ "last_poll": "2026-12-18T15:50:44Z"
 }
