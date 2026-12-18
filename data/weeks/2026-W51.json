@@ -2,6 +2,145 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/culture/2026/12/ai-clark-gable-king-of-hollywood/689859/",
+   "title": "AI Clark Gable Is a Sacrilege",
+   "author": "Megan Garber",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-18T19:20:00Z",
+   "summary": "A new microdrama starring a deepfake of the actor isn’t a tribute. It’s a violation.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/",
+   "title": "The Profound Unlikability of Tech Leaders",
+   "author": "Charlie Warzel",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-18T19:06:00Z",
+   "summary": "If tech leaders want to sell the promise of AI, they need to find a good message—and a good messenger.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/health/2026/12/thrift-stores-fast-fashion/689825/",
+   "title": "Thrift Stores Are Drowning in Fast Fashion",
+   "author": "Nancy Walecki",
+   "sections": [
+    "health"
+   ],
+   "published": "2026-12-18T18:01:35Z",
+   "summary": "The quality clothes that were once the best bargains are getting harder to find there.",
+   "sources": [
+    "feed:all",
+    "feed:health",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/485-deep-thoughts-about-internet-2026/689841/",
+   "title": "485 Deep Thoughts About the Internet in 2026",
+   "author": "Charlie Warzel",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-18T18:00:00Z",
+   "summary": "There are reasons for hope online.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/a-cure-for-ai-fatigue/689863/",
+   "title": "A Cure for AI Fatigue",
+   "author": "Talya Zax",
+   "sections": [
+    "books",
+    "newsletters"
+   ],
+   "published": "2026-12-18T17:30:00Z",
+   "summary": "Immersion in a kind of writing that’s distinctly different from Claude’s gently authoritative chatbot monotone can have a snap-out-of-it effect.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/why-mass-digital-outages/689501/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-18T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/flight-stop-safety/689447/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-18T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/drunk-math-party/689364/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-18T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-18-2026-space-telescope-advent-calendar-shining-protoplanetary-disk/689741/",
+   "title": "A Shining Protoplanetary Disk",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-18T16:52:15Z",
+   "summary": "Day 18 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
    "url": "https://www.theatlantic.com/politics/2026/12/ice-dhs-body-cameras/689826/",
    "title": "A Failure to Record",
    "author": "Nick Miroff",
@@ -12,7 +151,8 @@
    "summary": "ICE has spent millions on body-worn cameras. Officers aren’t turning them on.",
    "sources": [
     "feed:all",
-    "feed:politics"
+    "feed:politics",
+    "sitemap"
    ],
    "first_seen": "2026-12-18T15:50:44Z"
   },
