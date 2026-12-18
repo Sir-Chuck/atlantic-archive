@@ -2,6 +2,54 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/wife-domestic-work-historical-concept/689837/",
+   "title": "What the Work of a ‘Wife’ Entails",
+   "author": "Isabel Fattal",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-18T00:29:00Z",
+   "summary": "Over the course of American history, the word wife has come to far outgrow its actual definition.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T01:32:44Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/howard-lutnick-senate-hearing/689834/",
+   "title": "Who Said It, Howard Lutnick or My 4-Year-Old?",
+   "author": "Alexandra Petri",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-18T00:05:00Z",
+   "summary": "The commerce secretary would like to go home now.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T01:32:44Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-senate-hearing-commerce/689822/",
+   "title": "Howard Lutnick Might Have Just Saved His Job",
+   "author": "Vivian Salama",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-17T21:47:27Z",
+   "summary": "In his Senate testimony, the commerce secretary was unusually calm and collected for a Trump appointee.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T01:32:44Z"
+  },
+  {
    "url": "https://www.theatlantic.com/health/2026/12/measles-vaccine-early-immune-blunting/689815/",
    "title": "The Measles Predicament More Parents Are Facing",
    "author": "Nora Lowe",
