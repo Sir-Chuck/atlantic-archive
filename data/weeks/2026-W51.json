@@ -2,6 +2,116 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-19T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-19T13:22:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/maha-moms-vaccines-wellness/689612/",
+   "title": "Do the Anti-Vax Influencers Feel Bad Now?",
+   "author": "Annie Joy Williams",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-19T13:16:27Z",
+   "summary": "Measles is back, and the holistic health moms aren’t helping.",
+   "sources": [
+    "feed:all",
+    "feed:ideas"
+   ],
+   "first_seen": "2026-12-19T13:22:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/12/holiday-party-survey-yougov/689870/",
+   "title": "The Holiday Bash Is in Trouble",
+   "author": "Julie Beck",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-12-19T13:00:00Z",
+   "summary": "Fewer than half of Americans may go to a party this season—and even fewer plan to host one.",
+   "sources": [
+    "feed:all",
+    "feed:family"
+   ],
+   "first_seen": "2026-12-19T13:22:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/",
+   "title": "A Succession Crisis at the UN",
+   "author": "Kevin Sieff, Isaac Stanley-Becker",
+   "sections": [
+    "international",
+    "politics"
+   ],
+   "published": "2026-12-19T12:00:00Z",
+   "summary": "The Trump administration doesn’t seem to mind that the global body is about to be leaderless.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-19T13:22:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/chagos-islands-trump-britain/689843/",
+   "title": "The Faraway Islands Still Fighting for International Law",
+   "author": "Arash Azizi",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-19T12:00:00Z",
+   "summary": "Most Americans haven’t heard of the Chagos Archipelago, but Donald Trump is determined for the islands to remain under British rule.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-19T13:22:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/zero-ad-movie-christmas/689869/",
+   "title": "What the Most Popular Film in America Misses About Christmas",
+   "author": "Luis Parrales",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-19T12:00:00Z",
+   "summary": "Zero A.D.: The Birth of Christ sidelines the quiet richness of the Bible’s story.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-19T13:22:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/katie-miller-powerful-republican-woman/689864/",
+   "title": "The Chief of Staff’s Operator in Chief",
+   "author": "Ashley Parker, Michael Scherer",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-19T11:00:00Z",
+   "summary": "Katie Miller has proved herself to be much more than the average stay-at-home wife.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-19T13:22:42Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/democratic-majority-mistake-term-limits/689872/",
    "title": "Democrats Are Backing a Reform That Could Make Politics Worse",
    "author": "David A. Graham",
