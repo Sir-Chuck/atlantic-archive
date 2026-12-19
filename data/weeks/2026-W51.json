@@ -2,6 +2,21 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/anti-aging-obsession-america/689881/",
+   "title": "The Dangers of the Anti-Aging Obsession",
+   "author": "Isabel Fattal",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-19T17:43:00Z",
+   "summary": "Cosmetic procedures are yet another marker of our societal aversion to getting older.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters"
+   ],
+   "first_seen": "2026-12-19T18:33:33Z"
+  },
+  {
    "url": "https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/",
    "title": "",
    "author": "",
@@ -16,6 +31,37 @@
    "first_seen": "2026-12-19T13:22:42Z"
   },
   {
+   "url": "https://www.theatlantic.com/national/2026/12/republicans-breaking-with-trump-washington-week/689880/",
+   "title": "The Republicans Breaking From Trump",
+   "author": "The Editors",
+   "sections": [
+    "national"
+   ],
+   "published": "2026-12-19T16:58:48Z",
+   "summary": "Panelists on Washington Week With The Atlantic joined to discuss how the president may be facing a major rebuke from members of his own party.",
+   "sources": [
+    "feed:all",
+    "feed:national",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-19T18:33:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-19-2026-space-telescope-advent-calendar-distant-cluster-galaxies/689742/",
+   "title": "A Distant Cluster of Galaxies",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-19T16:50:21Z",
+   "summary": "Day 19 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-19T18:33:33Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/maha-moms-vaccines-wellness/689612/",
    "title": "Do the Anti-Vax Influencers Feel Bad Now?",
    "author": "Annie Joy Williams",
@@ -26,7 +72,8 @@
    "summary": "Measles is back, and the holistic health moms aren’t helping.",
    "sources": [
     "feed:all",
-    "feed:ideas"
+    "feed:ideas",
+    "sitemap"
    ],
    "first_seen": "2026-12-19T13:22:42Z"
   },
@@ -41,7 +88,8 @@
    "summary": "Fewer than half of Americans may go to a party this season—and even fewer plan to host one.",
    "sources": [
     "feed:all",
-    "feed:family"
+    "feed:family",
+    "sitemap"
    ],
    "first_seen": "2026-12-19T13:22:42Z"
   },
