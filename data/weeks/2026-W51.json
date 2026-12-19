@@ -12,7 +12,8 @@
    "summary": "Cosmetic procedures are yet another marker of our societal aversion to getting older.",
    "sources": [
     "feed:all",
-    "feed:newsletters"
+    "feed:newsletters",
+    "sitemap"
    ],
    "first_seen": "2026-12-19T18:33:33Z"
   },

@@ -1,7 +1,7 @@
 {
  "http_cache": {
   "https://www.theatlantic.com/feed/all/": {
-   "last_modified": "Sat, 19 Dec 2026 18:11:31 GMT"
+   "last_modified": "Sat, 19 Dec 2026 21:31:22 GMT"
   },
   "https://www.theatlantic.com/feed/channel/books/": {
    "last_modified": "Fri, 18 Dec 2026 19:53:28 GMT"
@@ -22,7 +22,7 @@
    "last_modified": "Wed, 19 Mar 2014 13:42:14 GMT"
   },
   "https://www.theatlantic.com/feed/channel/family/": {
-   "last_modified": "Sat, 19 Dec 2026 13:56:30 GMT"
+   "last_modified": "Sat, 19 Dec 2026 21:30:41 GMT"
   },
   "https://www.theatlantic.com/feed/channel/health/": {
    "last_modified": "Fri, 18 Dec 2026 21:45:47 GMT"
@@ -31,7 +31,7 @@
    "last_modified": "Sat, 19 Dec 2026 14:01:37 GMT"
   },
   "https://www.theatlantic.com/feed/channel/international/": {
-   "last_modified": "Sat, 19 Dec 2026 15:04:08 GMT"
+   "last_modified": "Sat, 19 Dec 2026 21:31:22 GMT"
   },
   "https://www.theatlantic.com/feed/channel/letters/": {
    "last_modified": "Tue, 08 Dec 2026 12:01:57 GMT"
@@ -43,7 +43,7 @@
    "last_modified": "Sat, 19 Dec 2026 16:58:49 GMT"
   },
   "https://www.theatlantic.com/feed/channel/newsletters/": {
-   "last_modified": "Sat, 19 Dec 2026 18:11:31 GMT"
+   "last_modified": "Sat, 19 Dec 2026 19:17:06 GMT"
   },
   "https://www.theatlantic.com/feed/channel/personal/": {
    "last_modified": "Fri, 06 Feb 2026 21:16:06 GMT"
@@ -52,7 +52,7 @@
    "last_modified": "Sat, 19 Dec 2026 00:23:11 GMT"
   },
   "https://www.theatlantic.com/feed/channel/politics/": {
-   "last_modified": "Sat, 19 Dec 2026 15:04:08 GMT"
+   "last_modified": "Sat, 19 Dec 2026 21:31:22 GMT"
   },
   "https://www.theatlantic.com/feed/channel/science/": {
    "last_modified": "Fri, 18 Dec 2026 17:38:05 GMT"
@@ -73,8 +73,8 @@
    "last_modified": "Fri, 18 Dec 2026 17:58:29 GMT"
   },
   "https://www.theatlantic.com/sitemaps/web-2026-12.xml": {
-   "last_modified": "Sat, 19 Dec 2026 16:58:49 GMT"
+   "last_modified": "Sat, 19 Dec 2026 21:31:22 GMT"
   }
  },
- "last_poll": "2026-12-19T18:33:33Z"
+ "last_poll": "2026-12-19T22:17:57Z"
 }
