@@ -2,6 +2,70 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/what-next-conservatism/689799/",
+   "title": "What Next for American Conservatism?",
+   "author": "David Brooks",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-20T14:00:00Z",
+   "summary": "Populism shattered the American right. Can it recover?",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T15:18:12Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/12/cloud-seeding-utah-rainmaker/689803/",
+   "title": "A 26-Year-Old Thinks He’s Solved the West’s Water Crisis",
+   "author": "Joshua Partlow",
+   "sections": [
+    "science"
+   ],
+   "published": "2026-12-20T13:00:00Z",
+   "summary": "Augustus Doricko wants to make rain at scale never before achieved.",
+   "sources": [
+    "feed:all",
+    "feed:science",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T15:18:12Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/six-unconventional-december-traditions-holiday-season/689879/",
+   "title": "Six Unconventional December Traditions",
+   "author": "Isabel Fattal",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-20T13:00:00Z",
+   "summary": "The Atlantic’s writers and editors share some of the more unusual rituals they turn to this time of year.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T15:18:12Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/israel-elections-lieberman-netanyahu/689861/",
+   "title": "The Unlikely Deal Behind Israel’s New Government",
+   "author": "Amir Tibon",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-20T11:41:29Z",
+   "summary": "With one cynical political maneuver, Avigdor Lieberman cracked open the bloc that kept Benjamin Netanyahu in power for almost two decades.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T15:18:12Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/anti-aging-obsession-america/689881/",
    "title": "The Dangers of the Anti-Aging Obsession",
    "author": "Isabel Fattal",
