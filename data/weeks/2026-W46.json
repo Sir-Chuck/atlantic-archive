@@ -15,6 +15,36 @@
     "sitemap"
    ],
    "first_seen": "2026-12-06T23:27:04Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/flight-stop-safety/689447/",
+   "title": "How to Land 4,000 Planes During a Ground Stop",
+   "author": "Joshua Partlow",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-11-14T03:33:33Z",
+   "summary": "No planes could take off; the ones in the air still had to land.",
+   "sources": [
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/drunk-math-party/689364/",
+   "title": "What I Learned at a Drunk-Math Party",
+   "author": "Lila Shroff",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-11-12T14:00:00Z",
+   "summary": "AI might be taking over mathematics research, but there is reason for hope when it comes to the uniquely human love of numbers.",
+   "sources": [
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
   }
  ]
 }

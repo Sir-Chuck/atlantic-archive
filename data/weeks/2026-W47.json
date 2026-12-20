@@ -17,6 +17,21 @@
     "sitemap"
    ],
    "first_seen": "2026-12-06T23:27:04Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/11/why-mass-digital-outages/689501/",
+   "title": "Everything Is Breaking",
+   "author": "Kate Klonick",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-11-19T01:32:00Z",
+   "summary": "Three theories that explain the internet outages",
+   "sources": [
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-18T20:36:56Z"
   }
  ]
 }

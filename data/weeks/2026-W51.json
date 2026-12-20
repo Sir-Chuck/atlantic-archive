@@ -2,6 +2,86 @@
  "week": "2026-W51",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/culture/2026/12/something-has-timothee-chalamet-feeling-less-smug-about-ballet/689883/",
+   "title": "Something Has Timothée Chalamet Feeling Less Smug About Ballet",
+   "author": "Janay Kingsberry",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-20T20:06:00Z",
+   "summary": "On SNL, the star mocked his own ego, warned about AI, and seemed worried about his own relevance.",
+   "sources": [
+    "feed:all",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-20T20:10:14Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/poem-ellen-bass-shadows/689820/",
+   "title": "Shadows",
+   "author": "Ellen Bass",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-20T17:00:00Z",
+   "summary": "A poem",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T20:10:14Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-20-2026-space-telescope-advent-calendar-stellar-breeding-ground/689743/",
+   "title": "A Stellar Breeding Ground",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-20T16:40:00Z",
+   "summary": "Day 20 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T20:10:14Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/us-national-debt-deficit/689871/",
+   "title": "America’s Debt Game Can Go On Only So Long",
+   "author": "Idrees Kahloon",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-20T16:15:19Z",
+   "summary": "At some point, the Jenga tower is bound to topple.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T20:10:14Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/serbia-attack-russian-sabotage/689882/",
+   "title": "A Deadly Attack in Serbia Fits a Pattern",
+   "author": "Michael Weiss",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-20T15:48:14Z",
+   "summary": "Russia’s military spy agency has a history of plausibly deniable acts of sabotage.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-20T20:10:14Z"
+  },
+  {
    "url": "https://www.theatlantic.com/podcasts/2026/12/what-next-conservatism/689799/",
    "title": "What Next for American Conservatism?",
    "author": "David Brooks",
@@ -318,48 +398,6 @@
     "feed:all",
     "feed:books",
     "feed:newsletters",
-    "sitemap"
-   ],
-   "first_seen": "2026-12-18T20:36:56Z"
-  },
-  {
-   "url": "https://www.theatlantic.com/technology/2026/11/why-mass-digital-outages/689501/",
-   "title": "",
-   "author": "",
-   "sections": [
-    "technology"
-   ],
-   "published": "2026-12-18T17:00:00Z",
-   "summary": "",
-   "sources": [
-    "sitemap"
-   ],
-   "first_seen": "2026-12-18T20:36:56Z"
-  },
-  {
-   "url": "https://www.theatlantic.com/technology/2026/11/flight-stop-safety/689447/",
-   "title": "",
-   "author": "",
-   "sections": [
-    "technology"
-   ],
-   "published": "2026-12-18T17:00:00Z",
-   "summary": "",
-   "sources": [
-    "sitemap"
-   ],
-   "first_seen": "2026-12-18T20:36:56Z"
-  },
-  {
-   "url": "https://www.theatlantic.com/technology/2026/11/drunk-math-party/689364/",
-   "title": "",
-   "author": "",
-   "sections": [
-    "technology"
-   ],
-   "published": "2026-12-18T17:00:00Z",
-   "summary": "",
-   "sources": [
     "sitemap"
    ],
    "first_seen": "2026-12-18T20:36:56Z"
