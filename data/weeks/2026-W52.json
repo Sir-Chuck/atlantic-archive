@@ -1,0 +1,99 @@
+{
+ "week": "2026-W52",
+ "articles": [
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/infrastructure-trains-south-coast-rail-progressives/689681/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T15:45:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
+   "title": "How Real AI Pushback Might Begin",
+   "author": "Gal Beckerman",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-21T14:08:36Z",
+   "summary": "It starts by fighting the idea that it’s inevitable.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T15:45:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/economy/2026/12/ai-hacking-bank-run/689857/",
+   "title": "The Scariest Thing About an AI Bank Hack",
+   "author": "Rogé Karma",
+   "sections": [
+    "economy"
+   ],
+   "published": "2026-12-21T12:30:00Z",
+   "summary": "If enough people start worrying all at once about losing access to their money, that could threaten the entire financial system.",
+   "sources": [
+    "feed:all",
+    "feed:economy",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T15:45:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/baseball-owners-are-right-actually/689873/",
+   "title": "The Baseball Owners Are Right, Actually",
+   "author": "Marc Novicoff",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-21T12:00:00Z",
+   "summary": "Just because a salary cap would make them richer doesn’t make it a bad idea.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T15:45:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/elena-kagan-west-point-hegseth/689832/",
+   "title": "Justice Kagan Was Disinvited From West Point",
+   "author": "Nancy A. Youssef, Missy Ryan",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-21T11:00:00Z",
+   "summary": "A long line of jurists has addressed cadets, but not under Pete Hegseth.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T15:45:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/trump-iran-failures/689865/",
+   "title": "Nearly Everything Trump Touched This Year Failed",
+   "author": "Jonathan Lemire",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-21T10:00:00Z",
+   "summary": "After the early success of the Venezuelan operation, the president faced misstep after misstep.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T15:45:15Z"
+  }
+ ]
+}
