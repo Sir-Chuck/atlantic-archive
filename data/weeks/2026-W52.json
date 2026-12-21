@@ -2,6 +2,170 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/books/2026/12/jack-livings-satisfied-short-story/689886/",
+   "title": "Satisfied",
+   "author": "Jack Livings",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-21T20:00:00Z",
+   "summary": "A short story",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-lutnick-huang-security-clearances/689895/",
+   "title": "Security Clearances Aren’t What They Used to Be",
+   "author": "Tom Nichols",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-21T19:24:33Z",
+   "summary": "The Nvidia scandal illustrates the Trump administration’s indifference to matters of secrecy.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-funeral-new-york/689892/",
+   "title": "At the Funeral of Jacky Liang",
+   "author": "George Packer",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-21T19:17:05Z",
+   "summary": "New Yorkers are tired of feeling afraid.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/radio-atlantic-cultural-pushback-2026/689801/",
+   "title": "The Cultural Pushback of 2026",
+   "author": "Adam Harris",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-21T18:00:00Z",
+   "summary": "Three Atlantic culture writers pick three cultural moments that defined the year",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/what-are-masculine-virtues/689379/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/populist-moment-over/689507/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/is-radicalism-the-answer/689201/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/11/can-beauty-make-us-good/689302/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2026/12/trump-oil-venezuela-exploitation/689033/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "magazine"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2026/12/hallmark-christmas-movie-actor/689028/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "magazine"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2026/11/anesthesia-brain-damage-death/688691/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "magazine"
+   ],
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/infrastructure-trains-south-coast-rail-progressives/689681/",
    "title": "",
    "author": "",
@@ -14,6 +178,21 @@
     "sitemap"
    ],
    "first_seen": "2026-12-21T15:45:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-21-2026-space-telescope-advent-calendar-lion-nebula/689744/",
+   "title": "The Lion Nebula",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-21T16:37:16Z",
+   "summary": "Day 21 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-21T23:05:56Z"
   },
   {
    "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
