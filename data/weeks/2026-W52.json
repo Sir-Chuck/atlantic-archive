@@ -2,6 +2,217 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/national-security/2026/12/veterans-free-speech-hegseth/689901/",
+   "title": "Why Some Veterans Are Afraid to Speak Out",
+   "author": "Erik Slavin",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-22T18:08:40Z",
+   "summary": "Pete Hegseth’s retaliation against Mark Kelly is a reminder that retirees have been left in a legal gray zone.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/jd-vance-mcentee-2028-republican/689923/",
+   "title": "The Booing of J. D. Vance Wasn’t Funny",
+   "author": "Jonathan Chait",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-22T17:53:53Z",
+   "summary": "A racist and anti-Semitic faction inside the GOP was announcing that it wants to play a major role in the 2028 presidential campaign.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/germany-afd-far-right/689922/",
+   "title": "Germany’s Feckless Response to the Far Right",
+   "author": "A. J. Goldmann",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-22T17:29:00Z",
+   "summary": "The mainstream parties have only compounded the AfD’s successes.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/british-government-house-lords/689906/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-22T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-22-2026-space-telescope-advent-calendar-cometary-globule/689745/",
+   "title": "A Cometary Globule",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-22T16:23:42Z",
+   "summary": "Day 22 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/will-america-lead-the-free-world-again/689866/",
+   "title": "Will America Lead the Free World Again?",
+   "author": "Anne Applebaum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-22T16:00:00Z",
+   "summary": "President Trump has undermined America’s democratic alliances. Can they be restored?",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/winnie-the-pooh-100th-anniversary-piglet-bravery/689868/",
+   "title": "An Ode to Piglet",
+   "author": "Lily Meyer",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-22T15:00:00Z",
+   "summary": "A. A. Milne’s beloved, cowardly character has taught a century’s worth of children that it’s all right to be afraid.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/cyberattacks-and-cyberstress/689905/",
+   "title": "Welcome to the Era of Cyberstress",
+   "author": "Matteo Wong, Alexandra Tremayne-Pengelly",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-22T14:57:10Z",
+   "summary": "Are you being paranoid about cyberattacks—or just prudent?",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/kenji-miyazawa-night-galactic-railroad-children/689890/",
+   "title": "The Japanese Children’s Book You’ll Want to Read",
+   "author": "Robert Rubsam",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-22T14:30:00Z",
+   "summary": "A new edition of Kenji Miyazawa’s beloved Night on the Galactic Railroad offers readers the opportunity to get to know a brilliant author.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/chinese-car-ban/689900/",
+   "title": "A Country Full of Expensive, Underwhelming Cars",
+   "author": "Saahil Desai",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-22T14:29:31Z",
+   "summary": "America is about to ban some of the world’s most affordable and high-tech vehicles.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/bill-belichick-unc-football-jordon-hudson/689819/",
+   "title": "How Bill Belichick Blew Up His Life",
+   "author": "Sally Jenkins",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-22T14:00:00Z",
+   "summary": "And put it back together",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/screen-time-vhs-players-flicker-low-stim/689891/",
+   "title": "The Sweet Spot for Screen Time",
+   "author": "Sophia Nguyen",
+   "sections": [
+    "culture",
+    "family"
+   ],
+   "published": "2026-12-22T12:30:00Z",
+   "summary": "The “slow media” movement aims to find a middle ground in the battle for a child’s attention span.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/lakesha-womack-north-carolina-midterms/689726/",
+   "title": "An Upset to Rule Them All",
+   "author": "Madeleine Carlisle",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-22T12:00:00Z",
+   "summary": "LaKesha Womack was elected to Congress after a medical crisis left her homeless.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-22T19:27:31Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/nature-nostalgia-tides-southern-california-coast/689910/",
    "title": "There’s No Going Back for the Southern California Coast",
    "author": "Conor Friedersdorf",
