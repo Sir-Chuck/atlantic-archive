@@ -2,6 +2,38 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/international/2026/12/netanyahu-israel-eisenkot-protest/689929/",
+   "title": "Netanyahu’s Violent Gamble",
+   "author": "Amir Tibon",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-22T21:30:46Z",
+   "summary": "Public chaos is meant to make the new Israeli government unsustainable.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T00:33:57Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/college-tuition-scholarships-sale/689860/",
+   "title": "The Demographic Crisis Comes for Colleges",
+   "author": "Rose Horowitch",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-22T20:00:00Z",
+   "summary": "Even big, brand-name schools are struggling.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T00:33:57Z"
+  },
+  {
    "url": "https://www.theatlantic.com/national-security/2026/12/veterans-free-speech-hegseth/689901/",
    "title": "Why Some Veterans Are Afraid to Speak Out",
    "author": "Erik Slavin",
