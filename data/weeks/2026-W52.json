@@ -2,6 +2,117 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/politics/2026/12/florida-amendment-3-austerity-doge/689919/",
+   "title": "The State That DOGE’d Itself",
+   "author": "Hana Kiros",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-23T15:30:54Z",
+   "summary": "Florida voters pulled off the biggest tax revolt the U.S. has seen in a generation. Now local governments are facing the consequences.",
+   "sources": [
+    "feed:all",
+    "feed:politics"
+   ],
+   "first_seen": "2026-12-23T15:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/immigration-asylum-talarico-christianity/689887/",
+   "title": "The Shame of the Christian Right",
+   "author": "Adam Serwer",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-23T13:07:34Z",
+   "summary": "Not long ago, plenty of Republicans would have described Jesus as a refugee.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T15:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/pokemon-cards-digital-rips-gambling/689940/",
+   "title": "Trading Cards Are Gambling’s Next Frontier",
+   "author": "Will Gottsegen",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-23T13:00:00Z",
+   "summary": "A nostalgic hobby gets gamified.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T15:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/lacma-redesign-david-geffen-galleries-review/689839/",
+   "title": "The Coolest New Museum Building in America",
+   "author": "Sebastian Smee",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-23T12:30:00Z",
+   "summary": "A $724 million upgrade to a Los Angeles institution this year makes the case for serendipity.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T15:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/trump-federal-government-transparency/689749/",
+   "title": "The Government Is Becoming a Black Box",
+   "author": "Marie-Rose Sheinerman",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-23T12:00:00Z",
+   "summary": "The White House likes to claim that it’s running the most transparent administration in history. Is it?",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T15:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/milwaukee-shooting-gun-control/689915/",
+   "title": "The Second Second Amendment",
+   "author": "Dave Cullen",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-23T12:00:00Z",
+   "summary": "How the Supreme Court turned the right to bear arms into an obligation",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T15:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/",
+   "title": "How to Make Free Health Care Make Sense",
+   "author": "Annie Lowrey",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-23T12:00:00Z",
+   "summary": "One primary-care clinic has figured it out.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T15:51:33Z"
+  },
+  {
    "url": "https://www.theatlantic.com/culture/2026/12/clint-eastwood-appreciation/689942/",
    "title": "The Ultimate American Cowboy",
    "author": "David Sims",
