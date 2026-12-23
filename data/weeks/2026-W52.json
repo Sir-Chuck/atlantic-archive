@@ -2,6 +2,22 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/culture/2026/12/clint-eastwood-appreciation/689942/",
+   "title": "The Ultimate American Cowboy",
+   "author": "David Sims",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-23T03:04:00Z",
+   "summary": "Clint Eastwood punctured national fictions, both on-and off-camera.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T07:22:16Z"
+  },
+  {
    "url": "https://www.theatlantic.com/international/2026/12/netanyahu-israel-eisenkot-protest/689929/",
    "title": "Netanyahu’s Violent Gamble",
    "author": "Amir Tibon",
