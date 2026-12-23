@@ -2,6 +2,132 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/books/2026/12/when-corporations-rule-silicon-valley-east-india-company/689956/",
+   "title": "When Companies Have Too Much Power",
+   "author": "Maha Rafi Atal",
+   "sections": [
+    "books"
+   ],
+   "published": "2026-12-23T21:05:00Z",
+   "summary": "From colonial trading corporations to Silicon Valley, some businesses have always tried to act like governments.",
+   "sources": [
+    "feed:all",
+    "feed:books"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-michael-moritz-auslander/689945/",
+   "title": "How the Son of Refugees Rose to the Top of Silicon Valley",
+   "author": "David Frum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-23T18:00:00Z",
+   "summary": "Sir Michael Moritz on his family’s escape from Nazi Germany, his rise in Silicon Valley, and the lessons of history for America today",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-23-2026-space-telescope-advent-calendar-chaotic-planet-forming-disk/689746/",
+   "title": "A Chaotic Planet-Forming Disk",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-23T17:14:31Z",
+   "summary": "Day 23 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
+   "author": "Matteo Wong",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-23T17:07:55Z",
+   "summary": "Agents are still breaking rules—and the company’s guardrails are porous.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/online-gambling-sportsbook-disclosures-satire/689949/",
+   "title": "Win the Ring With BetWorldwide (Restrictions Apply)",
+   "author": "Jay Katsir",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-23T17:03:04Z",
+   "summary": "Trading is risky. 18+ only. Okay, 16+ sometimes.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/2026-best-illustrations-photos/689778/",
+   "title": "The Atlantic’s Favorite Images of the Year",
+   "author": "The Atlantic Art Department",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-23T17:00:00Z",
+   "summary": "Artificial intelligence. Political contests. The best free restaurant bread in America. The Atlantic’s journalism covered a wide range of subjects in 2026, and our visuals did too.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-fandom-controversy/689936/",
+   "title": "Cursed Child",
+   "author": "Shirley Li",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-23T16:38:55Z",
+   "summary": "The Harry Potter franchise is inescapable, for better or worse.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/dune-part-three-love-story-paul-chani/689947/",
+   "title": "What Dune Has That Other Blockbusters Don’t",
+   "author": "Emma Stefansky",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-23T16:11:30Z",
+   "summary": "The third installment in Denis Villeneuve’s adaptation proves that grandeur doesn’t need to come at the cost of human emotion.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-23T21:24:11Z"
+  },
+  {
    "url": "https://www.theatlantic.com/politics/2026/12/florida-amendment-3-austerity-doge/689919/",
    "title": "The State That DOGE’d Itself",
    "author": "Hana Kiros",
@@ -12,7 +138,8 @@
    "summary": "Florida voters pulled off the biggest tax revolt the U.S. has seen in a generation. Now local governments are facing the consequences.",
    "sources": [
     "feed:all",
-    "feed:politics"
+    "feed:politics",
+    "sitemap"
    ],
    "first_seen": "2026-12-23T15:51:33Z"
   },
