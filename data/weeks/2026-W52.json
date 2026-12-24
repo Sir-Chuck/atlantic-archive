@@ -2,6 +2,22 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/a-lose-lose-plan-for-credit-card-debt/689966/",
+   "title": "A Counterproductive Attempt to Relieve Americans’ Debt",
+   "author": "Will Gottsegen",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-23T23:52:00Z",
+   "summary": "The proposal to cap credit-card interest rates may have unintended consequences.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T02:44:40Z"
+  },
+  {
    "url": "https://www.theatlantic.com/books/2026/12/when-corporations-rule-silicon-valley-east-india-company/689956/",
    "title": "When Companies Have Too Much Power",
    "author": "Maha Rafi Atal",
@@ -12,7 +28,8 @@
    "summary": "From colonial trading corporations to Silicon Valley, some businesses have always tried to act like governments.",
    "sources": [
     "feed:all",
-    "feed:books"
+    "feed:books",
+    "sitemap"
    ],
    "first_seen": "2026-12-23T21:24:11Z"
   },
