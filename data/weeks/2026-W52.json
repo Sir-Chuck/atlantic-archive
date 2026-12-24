@@ -2,6 +2,179 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/avengers-doomsday-dune-part-three-box-office-video-village/689972/",
+   "title": "Why Dunesday Didn’t Feel Like Barbenheimer",
+   "author": "David Sims",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-24T17:48:02Z",
+   "summary": "This year’s blockbuster duel isn’t quite the cultural phenomenon it could have been.",
+   "sources": [
+    "feed:newsletters"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-24-of-the-2026-space-telescope-advent-calendar-the-cats-paw-nebula/689747/",
+   "title": "The Cat’s Paw Nebula",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-24T16:29:32Z",
+   "summary": "Day 24 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/",
+   "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
+   "author": "Elias Wachtel",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-24T15:00:00Z",
+   "summary": "The Christmas wars are back and better than ever.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/",
+   "title": "Seriously, Buy a Road Atlas",
+   "author": "Saahil Desai",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-24T13:00:00Z",
+   "summary": "Hear me out.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+   "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+   "author": "Lila Shroff",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-24T13:00:00Z",
+   "summary": "The tech industry seems convinced that a “handover” is coming.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/",
+   "title": "The Hallmark Christmas Juggernaut",
+   "author": "Hanna Rosin",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-24T13:00:00Z",
+   "summary": "A fan attempts to convert a skeptic.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/",
+   "title": "Trump’s Time Tax",
+   "author": "Juliette Kayyem",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-24T13:00:00Z",
+   "summary": "The president’s deal to buy the D.C. headquarters of the American Red Cross comes at a high price.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/literary-fiction-ai-slop/689967/",
+   "title": "The Real Scandal of AI in Literary Fiction",
+   "author": "Tyler Austin Harper",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-24T12:35:00Z",
+   "summary": "If robot slop seems to have made it undetected into nearly 100 journals, does that not suggest that slop was already the standard?",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/",
+   "title": "Trusting God Through the Fire",
+   "author": "Krystle Champagne-Norwood",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-24T12:00:00Z",
+   "summary": "How our Christian faith saved my family in a trying year",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/",
+   "title": "Christianity Is Becoming a Minority Religion",
+   "author": "Elizabeth Bruenig",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-24T12:00:00Z",
+   "summary": "That’s not necessarily a bad thing for the faith.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/the-best-podcasts-of-2026-onlyfantasy-paper-trail/689461/",
+   "title": "The 18 Best Podcasts of 2026",
+   "author": "Benjamin Cannon",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-24T12:00:00Z",
+   "summary": "Masterful storytelling, no camera required",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T17:49:29Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/a-lose-lose-plan-for-credit-card-debt/689966/",
    "title": "A Counterproductive Attempt to Relieve Americans’ Debt",
    "author": "Will Gottsegen",
