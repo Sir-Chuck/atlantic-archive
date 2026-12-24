@@ -2,16 +2,36 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/aging-cranky-and-grateful-at-christmas/689978/",
+   "title": "I am Older, Grumpier, and More Grateful This Christmas",
+   "author": "Tom Nichols",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-24T18:29:00Z",
+   "summary": "Perspective is both harder and easier to hold on to as you age.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-24T23:04:14Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/avengers-doomsday-dune-part-three-box-office-video-village/689972/",
    "title": "Why Dunesday Didn’t Feel Like Barbenheimer",
    "author": "David Sims",
    "sections": [
+    "culture",
     "newsletters"
    ],
    "published": "2026-12-24T17:48:02Z",
    "summary": "This year’s blockbuster duel isn’t quite the cultural phenomenon it could have been.",
    "sources": [
-    "feed:newsletters"
+    "feed:all",
+    "feed:culture",
+    "feed:newsletters",
+    "sitemap"
    ],
    "first_seen": "2026-12-24T17:49:29Z"
   },
