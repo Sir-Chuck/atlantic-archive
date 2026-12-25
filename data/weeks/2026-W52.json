@@ -2,6 +2,117 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/",
+   "title": "A Starburst Galaxy",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-25T16:07:35Z",
+   "summary": "Day 25 of the 2026 Space Telescope Advent Calendar",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-25T17:50:27Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/most-memorable-advice-2026/689963/",
+   "title": "The Most Memorable Advice of 2026",
+   "author": "Kim Jao, Sophia Pirani",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-25T13:30:00Z",
+   "summary": "Atlantic writers on being a good parent, friend, and partner in the new year",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-25T17:50:27Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/emily-st-john-mandel-exit-party-timelines/689840/",
+   "title": "Who Will You Be at the End of the World?",
+   "author": "Charlie Warzel",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-25T13:00:00Z",
+   "summary": "The hidden hope in Emily St. John Mandel’s fiction",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-25T17:50:27Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/12/68-science-health-tech-facts/689904/",
+   "title": "68 Facts That Blew Our Minds in 2026",
+   "author": "The Atlantic Science Desk",
+   "sections": [
+    "science"
+   ],
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "Corned porpoise, anyone?",
+   "sources": [
+    "feed:all",
+    "feed:science",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-25T17:50:27Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/joe-biden-legacy/689944/",
+   "title": "Joe Biden’s Winter",
+   "author": "Jonathan Lemire",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "A former president with a long legacy is now remembered for his worst decision.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-25T17:50:27Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/",
+   "title": "The Misunderstood Story of Two of America’s Most Famous Songs",
+   "author": "Ben Schwartz",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "“God Bless America” and “This Land Is Your Land” grew out of a divisive World War II–era political debate. But more unites the songs and their authors than separates them.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-25T17:50:27Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/",
+   "title": "The Surprising Thing About the New Harry Potter Series",
+   "author": "Sophie Gilbert",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "More than previous adaptations, the HBO show attempts to define itself as something emotionally new.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-25T17:50:27Z"
+  },
+  {
    "url": "https://www.theatlantic.com/newsletters/2026/12/aging-cranky-and-grateful-at-christmas/689978/",
    "title": "I am Older, Grumpier, and More Grateful This Christmas",
    "author": "Tom Nichols",
@@ -862,20 +973,6 @@
   },
   {
    "url": "https://www.theatlantic.com/magazine/2026/12/hallmark-christmas-movie-actor/689028/",
-   "title": "",
-   "author": "",
-   "sections": [
-    "magazine"
-   ],
-   "published": "2026-12-21T17:00:00Z",
-   "summary": "",
-   "sources": [
-    "sitemap"
-   ],
-   "first_seen": "2026-12-21T23:05:56Z"
-  },
-  {
-   "url": "https://www.theatlantic.com/magazine/2026/11/anesthesia-brain-damage-death/688691/",
    "title": "",
    "author": "",
    "sections": [
