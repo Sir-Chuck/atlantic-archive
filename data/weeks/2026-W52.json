@@ -2,6 +2,119 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/national/2026/12/year-in-review-washington-week/689979/",
+   "title": "A Year in Review",
+   "author": "The Editors",
+   "sections": [
+    "national"
+   ],
+   "published": "2026-12-26T14:38:47Z",
+   "summary": "Panelists on Washington Week With The Atlantic joined to discuss some of the events of 2026—and what they could mean for the year ahead.",
+   "sources": [
+    "feed:all",
+    "feed:national",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-26T16:31:30Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2026/12/cazalet-chronicles-elizabeth-jane-howard-book-review/689917/",
+   "title": "A Delicious Warning About Clinging to the Past",
+   "author": "Lily Meyer",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-26T13:20:00Z",
+   "summary": "A classic English novel follows one family’s struggle to accept change. It’s perfect reading on the eve of a new year.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-26T16:31:30Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/photography/2026/12/2026-year-volcanic-activity/689800/",
+   "title": "Photos: The Year in Volcanic Activity",
+   "author": "Alan Taylor",
+   "sections": [
+    "photography"
+   ],
+   "published": "2026-12-26T13:00:00Z",
+   "summary": "Images of the wide variety of volcanic activity that took place in 2026",
+   "sources": [
+    "feed:all",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-26T16:31:30Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/what-americans-ate-this-year/689785/",
+   "title": "What Americans Ate This Year",
+   "author": "Grace Buono",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-26T13:00:00Z",
+   "summary": "A collection of stories examining how the food that filled our plates in 2026 reflected shifts in palate, climate, and more",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-26T16:31:30Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/anthony-constantino-republican-congress/689968/",
+   "title": "The Most Outrageous Member of Congress Hasn’t Even Been Sworn In Yet",
+   "author": "Madeleine Carlisle",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-26T12:00:00Z",
+   "summary": "Anthony Constantino—a businessman turned boxer turned MAGA rapper—heads to Congress ready to fight.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-26T16:31:30Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+   "title": "Your AI Agent Isn’t Working for You",
+   "author": "Lindsay Owens, Alex Jacquez",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-26T12:00:00Z",
+   "summary": "The shopping may be more convenient, but you’ll probably spend more.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-26T16:31:30Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/49ers-uncs-age/689959/",
+   "title": "The Rise of the Uncs",
+   "author": "Sally Jenkins",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-26T12:00:00Z",
+   "summary": "The San Francisco 49ers have the league’s oldest roster—and its best record.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-26T16:31:30Z"
+  },
+  {
    "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/",
    "title": "A Starburst Galaxy",
    "author": "Alan Taylor",
