@@ -2,6 +2,90 @@
  "week": "2026-W52",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/books/2026/12/a-poem-by-georgia-san-li-cityscape/689941/",
+   "title": "Cityscape",
+   "author": "Georgia San Li",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-27T15:00:00Z",
+   "summary": "A poem",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-27T15:26:53Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/christopher-beha/689893/",
+   "title": "Do Atheists Have Belief?",
+   "author": "David Brooks",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-27T14:00:00Z",
+   "summary": "The novelist Christopher Beha argues that everyone—even atheists—must take some things on faith.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-27T15:26:53Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/",
+   "title": "The Secret to a Good Jane Austen Adaptation",
+   "author": "Sophie Gilbert",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2026-12-27T13:20:00Z",
+   "summary": "Her dialogue is fairly perfect. Her characters manage themselves. What’s an enterprising director to do?",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-27T15:26:53Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/",
+   "title": "The $1,915 Hair Appointment",
+   "author": "Jenisha Watts",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-27T13:00:00Z",
+   "summary": "Black women are spending more and more on our hair.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-27T15:26:53Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/15-of-our-most-read-stories-of-2026/689952/",
+   "title": "15 of Our Most-Read Stories of 2026",
+   "author": "Bhumika Tharoor",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-27T12:00:00Z",
+   "summary": "These articles explore the best free restaurant bread in America, a weekend at Jeff Bezos’s private retreat, and more.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-27T15:26:53Z"
+  },
+  {
    "url": "https://www.theatlantic.com/national/2026/12/year-in-review-washington-week/689979/",
    "title": "A Year in Review",
    "author": "The Editors",
