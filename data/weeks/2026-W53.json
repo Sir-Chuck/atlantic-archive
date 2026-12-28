@@ -1,0 +1,165 @@
+{
+ "week": "2026-W53",
+ "articles": [
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/",
+   "title": "Trump’s One Moment of Inadvertent Candor",
+   "author": "Jonathan Chait",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-28T20:18:23Z",
+   "summary": "In a rambling appearance before the cameras at Mar-a-Lago, the president seemed to share more than he intended.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/",
+   "title": "Why Did Trump Strike Cuba Now?",
+   "author": "Tom Nichols",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-28T16:18:21Z",
+   "summary": "The stated rationale for the operation doesn’t make much sense.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/trump-jfk-cuba/689984/",
+   "title": "Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
+   "author": "Eliot A. Cohen",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-28T14:08:16Z",
+   "summary": "The president’s actions illuminate a disturbing set of truths.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/trump-attacks-cuba/689982/",
+   "title": "Trump Makes His Move on Cuba",
+   "author": "Nancy A. Youssef, Matt Viser, Sarah Fitzpatrick",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-28T14:08:12Z",
+   "summary": "The first direct strike since the Bay of Pigs may be a prelude to more.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/technology/2026/12/tv-wheels-perfect-idea/689909/",
+   "title": "Put Your TV on Wheels",
+   "author": "Kaitlyn Tiffany",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-28T14:00:00Z",
+   "summary": "I can’t think of a problem that this doesn’t solve.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/america-turning-point-politics-2026/689802/",
+   "title": "America at a Turning Point",
+   "author": "Adam Harris",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-28T13:00:00Z",
+   "summary": "Looking back at the political moments that defined 2026",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/12/el-nino-2027-heat/689931/",
+   "title": "Get Ready for Heat Like Human Civilization Has Never Known",
+   "author": "Joshua Partlow",
+   "sections": [
+    "science"
+   ],
+   "published": "2026-12-28T12:00:00Z",
+   "summary": "But the pace of climate change may be slowing down.",
+   "sources": [
+    "feed:all",
+    "feed:science",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/presidents-own-marine-band-trump/689564/",
+   "title": "The President’s Own Pep Band",
+   "author": "Matt Viser",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-28T12:00:00Z",
+   "summary": "For decades, the Marine Band has been part of the background at the White House. President Trump is pushing it into the spotlight.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/press-clause-first-amendment/689885/",
+   "title": "The Strange Case of the First Amendment’s Press Clause",
+   "author": "Laura Handman, Lee Levine",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-28T12:00:00Z",
+   "summary": "It ought to mean something above and beyond what the speech clause already protects, but courts haven’t always seen it that way.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/ai-music-2026-two-shell/689969/",
+   "title": "I Love an AI Song. So What?",
+   "author": "Spencer Kornhaber",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-28T12:00:00Z",
+   "summary": "And it’s not because I’m a sucker for slop.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-28T20:53:40Z"
+  }
+ ]
+}
