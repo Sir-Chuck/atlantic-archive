@@ -2,6 +2,38 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/",
+   "title": "Remember the Maine",
+   "author": "James Stavridis",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-28T22:59:32Z",
+   "summary": "A previous intervention in Cuba offers the president a cautionary tale.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T03:46:29Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/",
+   "title": "The Hottest Book to Carry Around in 2027",
+   "author": "Alexandra Petri",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-28T22:00:00Z",
+   "summary": "It’s The Personal Memoirs of Ulysses S. Grant.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T03:46:29Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/",
    "title": "Trump’s One Moment of Inadvertent Candor",
    "author": "Jonathan Chait",
