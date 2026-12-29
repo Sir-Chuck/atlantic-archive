@@ -2,6 +2,120 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/technology/2026/12/car-voice-assistants-ai-device/689808/",
+   "title": "Everyone Is Talking to Their Cars",
+   "author": "Tim Levin",
+   "sections": [
+    "technology"
+   ],
+   "published": "2026-12-29T12:00:00Z",
+   "summary": "The AI device is here, and it has four wheels.",
+   "sources": [
+    "feed:all",
+    "feed:technology",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T12:46:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/medicaid-cuts-democrats-congress/689921/",
+   "title": "Medicaid Is Democrats’ First Big Test",
+   "author": "Toluse Olorunnipa",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-29T12:00:00Z",
+   "summary": "Democrats want to reverse Medicaid cuts but don’t know how they’ll do it.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T12:46:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national-security/2026/12/women-spies-cia/689954/",
+   "title": "We Need Women Spies",
+   "author": "Holly Walker",
+   "sections": [
+    "national-security"
+   ],
+   "published": "2026-12-29T12:00:00Z",
+   "summary": "But the CIA is doing all it can to make them feel unwelcome in the ranks.",
+   "sources": [
+    "feed:all",
+    "feed:national-security",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T12:46:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/02/levine-after-uncle-toms-cabin-review/689836/",
+   "title": "Life After Uncle Tom’s Cabin",
+   "author": "Jake Lundberg",
+   "sections": [
+    "books",
+    "culture",
+    "magazine"
+   ],
+   "published": "2026-12-29T12:00:00Z",
+   "summary": "Harriet Beecher Stowe spent much of her career reckoning with the limitations of the novel that made her famous.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-29T12:46:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/12/children-shame-take-the-note/689953/",
+   "title": "One Great Trick to Help a Kid Take Criticism",
+   "author": "Kate Manne",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-12-29T12:00:00Z",
+   "summary": "Some children become undone when they think they’ve behaved badly. A simple phrase can tweak their perspective.",
+   "sources": [
+    "feed:all",
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T12:46:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/culture/2026/12/wnba-next-commissioner/689970/",
+   "title": "The Hunt for the Next WNBA Commissioner",
+   "author": "Jemele Hill",
+   "sections": [
+    "culture"
+   ],
+   "published": "2026-12-29T12:00:00Z",
+   "summary": "It’s one of the best open jobs in sports, but it comes with high expectations.",
+   "sources": [
+    "feed:all",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T12:46:35Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/easter-island-collapse-mystery/689925/",
+   "title": "Who Killed the Easter Islanders?",
+   "author": "Helen Lewis",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-29T11:00:00Z",
+   "summary": "What I learned at the end of the world",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T12:46:35Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/",
    "title": "Remember the Maine",
    "author": "James Stavridis",
