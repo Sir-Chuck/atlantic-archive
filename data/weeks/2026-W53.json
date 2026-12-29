@@ -2,6 +2,86 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/",
+   "title": "Trump Promises Regime Change Without the Hard Parts",
+   "author": "Will Freeman",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-29T19:36:50Z",
+   "summary": "The incongruity in the president’s plan for Cuba",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T20:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/",
+   "title": "Trump’s Motives in Cuba Are Obviously Suspect",
+   "author": "David Frum",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-29T16:12:15Z",
+   "summary": "The president’s explanation is difficult to accept.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T20:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/partly-convincing-rationale-cuba-attack/689990/",
+   "title": "A Partly Convincing Rationale for the Cuba Attack",
+   "author": "Graeme Wood",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-29T15:40:00Z",
+   "summary": "The Trump administration wants to keep Cuba from becoming “the Houthis of the Caribbean.”",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T20:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/israel-netanyahu-trump/689989/",
+   "title": "The Pro-Netanyahu Mobs Are Sending a Message to Trump",
+   "author": "Amir Tibon",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-29T13:59:09Z",
+   "summary": "The protesters, and the politicians encouraging them, have a warning for the U.S. president.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T20:51:33Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/can-americans-still-talk-about-history/689903/",
+   "title": "Can Americans Still Talk About History?",
+   "author": "Anne Applebaum",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-29T13:00:00Z",
+   "summary": "Ken Burns thinks Donald Trump’s efforts to control the cultural narrative will fail.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-29T20:51:33Z"
+  },
+  {
    "url": "https://www.theatlantic.com/technology/2026/12/car-voice-assistants-ai-device/689808/",
    "title": "Everyone Is Talking to Their Cars",
    "author": "Tim Levin",
