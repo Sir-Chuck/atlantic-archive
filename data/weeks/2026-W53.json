@@ -2,6 +2,102 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/technology-changes-machinery-aging/689977/",
+   "title": "I Don’t Know How to Use My New Car",
+   "author": "Ian Bogost",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-30T13:00:00Z",
+   "summary": "Over time, change you did not choose makes your life unfamiliar. You still need to live it.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-30T17:46:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/magazine/2027/02/van-eyck-portraits-national-gallery-london/689828/",
+   "title": "Van Eyck’s Democracy of Detail",
+   "author": "Susan Tallman",
+   "sections": [
+    "culture",
+    "magazine"
+   ],
+   "published": "2026-12-30T13:00:00Z",
+   "summary": "The verisimilitude of his portraiture helped change the understanding of what painting can do.",
+   "sources": [
+    "feed:all",
+    "feed:culture"
+   ],
+   "first_seen": "2026-12-30T17:46:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/international/2026/12/german-far-right-not-nazis/689946/",
+   "title": "The German Far Right Aren’t Actually Nazis",
+   "author": "Isaac Stanley-Becker",
+   "sections": [
+    "international"
+   ],
+   "published": "2026-12-30T12:00:00Z",
+   "summary": "Applying that label misses what is truly revolutionary about the AfD.",
+   "sources": [
+    "feed:all",
+    "feed:international",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-30T17:46:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/",
+   "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+   "author": "Robin Wigglesworth",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-30T12:00:00Z",
+   "summary": "America’s financial health is deteriorating, but at such a slow rate that voters might not notice until it’s too late.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-30T17:46:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/",
+   "title": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+   "author": "Jim VandeHei",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-30T12:00:00Z",
+   "summary": "Prepare to supervise your own AI doppelgänger.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-30T17:46:15Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/family/2026/12/ai-cooking-robots/689817/",
+   "title": "Don’t Let the Robots Into Your Kitchen",
+   "author": "Tyler Austin Harper",
+   "sections": [
+    "family"
+   ],
+   "published": "2026-12-30T12:00:00Z",
+   "summary": "Using AI to help with cooking turns a social activity into an antisocial activity.",
+   "sources": [
+    "feed:all",
+    "feed:family",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-30T17:46:15Z"
+  },
+  {
    "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/",
    "title": "The Russia-Size Hole in Trump’s Cuba Strategy",
    "author": "Simon Shuster",
