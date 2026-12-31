@@ -2,6 +2,86 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/",
+   "title": "What Trump Wants From Cuba",
+   "author": "Hanna Rosin",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2026-12-31T13:00:00Z",
+   "summary": "The reasons for bombing the country don’t add up so far.",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-31T15:26:58Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2026/12/texas-democrats-abortion/689924/",
+   "title": "The Texas Democrats Rethinking the State’s Abortion Policy",
+   "author": "Gabby Deutch",
+   "sections": [
+    "politics"
+   ],
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "After turning Texas blue, Democrats have to learn how to govern.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-31T15:26:58Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/us-aid-ukraine-russia-war/689930/",
+   "title": "Russia Is Fighting Dirty—With America’s Help",
+   "author": "Phillips Payson O’Brien",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "Trump and his allies have crippled the country’s defense against air attacks.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-31T15:26:58Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2026/12/southern-public-universities-enrollment/689937/",
+   "title": "How the South Swallowed Higher Education",
+   "author": "Rose Horowitch",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "The college business is rough these days—unless you’re a big-name southern state school.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-31T15:26:58Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/health/2026/12/new-years-resolution-about-someone-else/689926/",
+   "title": "The Best New Year’s Resolution Is One About Other People",
+   "author": "Nancy Walecki",
+   "sections": [
+    "health"
+   ],
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "A commitment to helping someone else has its own benefit.",
+   "sources": [
+    "feed:all",
+    "feed:health",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-31T15:26:58Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/",
    "title": "Regime Change in Cuba Just Got Harder",
    "author": "Robert F. Worth",

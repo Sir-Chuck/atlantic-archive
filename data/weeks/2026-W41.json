@@ -6,12 +6,14 @@
    "title": "When Anesthesia Goes Wrong",
    "author": "Sarah Zhang",
    "sections": [
+    "health",
     "magazine",
     "science"
    ],
    "published": "2026-10-05T11:30:00Z",
    "summary": "A teenage boy went into surgery for a broken arm and emerged with brain damage. His mother was determined to figure out what had happened.",
    "sources": [
+    "feed:health",
     "feed:science",
     "sitemap"
    ],
