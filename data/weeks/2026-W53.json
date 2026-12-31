@@ -2,6 +2,38 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2026/12/how-zelensky-knows-that-putin-doesnt-want-peace/689995/",
+   "title": "Zelensky Has News for Trump’s Negotiators",
+   "author": "Anne Applebaum",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2026-12-31T19:00:37Z",
+   "summary": "In an interview, the Ukrainian president says Putin is not ready to end the war.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-31T21:56:44Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/newsletters/2026/12/the-case-for-a-squeaky-exercise-machine-from-the-80s/689976/",
+   "title": "The Best Exercise Machine Ever Invented",
+   "author": "Jake Lundberg",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2026-12-31T19:00:00Z",
+   "summary": "It’s rusty and squeaky, but it’s also my favorite part of my day.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2026-12-31T21:56:44Z"
+  },
+  {
    "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/",
    "title": "What Trump Wants From Cuba",
    "author": "Hanna Rosin",
