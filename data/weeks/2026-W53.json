@@ -2,6 +2,86 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2027/01/grief-loss-family-love/689566/",
+   "title": "",
+   "author": "",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2027-01-01T17:00:00Z",
+   "summary": "",
+   "sources": [
+    "sitemap"
+   ],
+   "first_seen": "2027-01-01T20:00:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/podcasts/2027/01/galaxy-brain-eight-big-predictions-tech-2027/689898/",
+   "title": "Eight Big Predictions for Tech in 2027",
+   "author": "Charlie Warzel",
+   "sections": [
+    "podcasts"
+   ],
+   "published": "2027-01-01T13:00:00Z",
+   "summary": "Can AI overcome its PR crisis?",
+   "sources": [
+    "feed:all",
+    "feed:podcasts",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-01T20:00:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2027/01/tmz-dc-washington-pop-politics/689939/",
+   "title": "The ‘TMZ Question’ Is Taking Over Capitol Hill",
+   "author": "Matt Viser",
+   "sections": [
+    "politics"
+   ],
+   "published": "2027-01-01T12:00:00Z",
+   "summary": "The outlet rarely bothers with policy issues. It just wants to see some viral authenticity.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-01T20:00:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/",
+   "title": "Photographs Do Not Exist Anymore",
+   "author": "Ian Bogost",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2027-01-01T12:00:00Z",
+   "summary": "I tried to cull the 50,000 pictures on my iPhone. Now I don’t know what a photo is.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-01T20:00:42Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/books/2027/01/anti-resolution-reading-list-2027-new-year/689971/",
+   "title": "Resolve to Read These Seven Books",
+   "author": "Bekah Waalkes",
+   "sections": [
+    "books",
+    "culture"
+   ],
+   "published": "2027-01-01T12:00:00Z",
+   "summary": "Literature shouldn’t be part of a dreary routine, like eating your vegetables. In 2027, try these unconventional titles, each beautiful and bizarre in its own way.",
+   "sources": [
+    "feed:all",
+    "feed:books",
+    "feed:culture",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-01T20:00:42Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2026/12/how-zelensky-knows-that-putin-doesnt-want-peace/689995/",
    "title": "Zelensky Has News for Trump’s Negotiators",
    "author": "Anne Applebaum",
