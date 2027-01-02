@@ -2,6 +2,54 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/ideas/2027/01/young-people-political-breakups/688742/",
+   "title": "He’s a 10, But He Voted for Trump",
+   "author": "Amogh Dimri",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2027-01-02T12:00:00Z",
+   "summary": "The urge to break up over politics is strongest on the left.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-02T15:29:01Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/ideas/2027/01/john-henry-newman-university/689974/",
+   "title": "The Best Way to Solve Today’s Higher-Ed Crisis Comes From a 175-Year-Old Book",
+   "author": "Randy Boyagoda",
+   "sections": [
+    "ideas"
+   ],
+   "published": "2027-01-02T12:00:00Z",
+   "summary": "John Henry Newman knew what college is really for.",
+   "sources": [
+    "feed:all",
+    "feed:ideas",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-02T15:29:01Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/",
+   "title": "Democrats Are Searching for Four GOP Votes",
+   "author": "Toluse Olorunnipa, Gabby Deutch",
+   "sections": [
+    "politics"
+   ],
+   "published": "2027-01-02T11:00:00Z",
+   "summary": "Senate Democrats need the support of four Republicans to pass most legislation.",
+   "sources": [
+    "feed:all",
+    "feed:politics",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-02T15:29:01Z"
+  },
+  {
    "url": "https://www.theatlantic.com/national-security/2027/01/iran-strikes-trump-israel/689999/",
    "title": "Trump Takes Another Shot at Iran",
    "author": "Nancy A. Youssef, Jonathan Lemire",

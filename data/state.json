@@ -1,7 +1,7 @@
 {
  "http_cache": {
   "https://www.theatlantic.com/feed/all/": {
-   "last_modified": "Sat, 02 Jan 2027 05:01:04 GMT"
+   "last_modified": "Sat, 02 Jan 2027 14:57:51 GMT"
   },
   "https://www.theatlantic.com/feed/channel/books/": {
    "last_modified": "Fri, 01 Jan 2027 20:46:43 GMT"
@@ -28,7 +28,7 @@
    "last_modified": "Thu, 31 Dec 2026 14:16:22 GMT"
   },
   "https://www.theatlantic.com/feed/channel/ideas/": {
-   "last_modified": "Sat, 02 Jan 2027 05:01:04 GMT"
+   "last_modified": "Sat, 02 Jan 2027 14:57:51 GMT"
   },
   "https://www.theatlantic.com/feed/channel/international/": {
    "last_modified": "Wed, 30 Dec 2026 14:12:48 GMT"
@@ -52,7 +52,7 @@
    "last_modified": "Fri, 01 Jan 2027 20:47:58 GMT"
   },
   "https://www.theatlantic.com/feed/channel/politics/": {
-   "last_modified": "Fri, 01 Jan 2027 20:47:35 GMT"
+   "last_modified": "Sat, 02 Jan 2027 13:37:00 GMT"
   },
   "https://www.theatlantic.com/feed/channel/science/": {
    "last_modified": "Mon, 28 Dec 2026 13:57:06 GMT"
@@ -76,8 +76,8 @@
    "last_modified": "Fri, 01 Jan 2027 16:27:42 GMT"
   },
   "https://www.theatlantic.com/sitemaps/web-2027-01.xml": {
-   "last_modified": "Sat, 02 Jan 2027 05:01:04 GMT"
+   "last_modified": "Sat, 02 Jan 2027 14:57:51 GMT"
   }
  },
- "last_poll": "2027-01-02T07:54:55Z"
+ "last_poll": "2027-01-02T15:29:01Z"
 }
