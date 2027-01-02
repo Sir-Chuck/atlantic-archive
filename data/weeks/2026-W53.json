@@ -2,6 +2,22 @@
  "week": "2026-W53",
  "articles": [
   {
+   "url": "https://www.theatlantic.com/newsletters/2027/01/devices-cloud-storage-memories/690000/",
+   "title": "How Our Devices Preserve—And Warp—Our Memories",
+   "author": "Isabel Fattal",
+   "sections": [
+    "newsletters"
+   ],
+   "published": "2027-01-02T16:24:00Z",
+   "summary": "Digitally mediated stories may tell us more about our relationship with technology than about our own lives.",
+   "sources": [
+    "feed:all",
+    "feed:newsletters",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-02T20:52:12Z"
+  },
+  {
    "url": "https://www.theatlantic.com/ideas/2027/01/young-people-political-breakups/688742/",
    "title": "He’s a 10, But He Voted for Trump",
    "author": "Amogh Dimri",
@@ -32,6 +48,22 @@
     "sitemap"
    ],
    "first_seen": "2027-01-02T15:29:01Z"
+  },
+  {
+   "url": "https://www.theatlantic.com/national/2027/01/future-of-conservatism-washington-week/689980/",
+   "title": "What Does the Future of Conservatism Look Like?",
+   "author": "The Editors",
+   "sections": [
+    "national"
+   ],
+   "published": "2027-01-02T11:15:00Z",
+   "summary": "Panelists discussed whether J. D. Vance is the future of the Republican Party",
+   "sources": [
+    "feed:all",
+    "feed:national",
+    "sitemap"
+   ],
+   "first_seen": "2027-01-02T20:52:12Z"
   },
   {
    "url": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/",
